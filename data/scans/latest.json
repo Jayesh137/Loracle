@@ -1,47 +1,48 @@
 {
-  "scan_time": "2026-11-29T23:50:19.240001+00:00",
+  "scan_time": "2026-11-30T05:56:30.761364+00:00",
   "wallets_scanned": 499,
-  "matches_found": 64,
+  "matches_found": 38,
   "results": [
     {
-      "wallet": "0x0c06d146810410b5703561ce614e0cc9f6a5e618",
-      "score": 0.5694,
+      "wallet": "0xc5682e404f3d68ea4b461f0a22dfe8d7155de86a",
+      "score": 0.5982,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.8805,
+        "timing_profile": 0.9555,
         "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
+        "entry_exit_style": 0.9999,
         "hold_duration": 0.0
       },
-      "fills_count": 900,
-      "scanned_at": "2026-11-29T23:44:13.774378+00:00",
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:50:34.255442+00:00",
       "fingerprint": {
         "asset_preferences": {
           "coins_traded": [
-            "BTC"
+            "xyz:BRENTOIL",
+            "xyz:COPPER",
+            "xyz:SKHX"
           ],
           "coin_frequency": {
-            "BTC": 1.0
+            "xyz:SKHX": 0.949,
+            "xyz:COPPER": 0.0325,
+            "xyz:BRENTOIL": 0.0185
           },
           "top_5_by_volume": [
-            "BTC"
+            "xyz:SKHX",
+            "xyz:COPPER",
+            "xyz:BRENTOIL"
           ]
         },
         "timing_profile": {
           "hourly_distribution": [
-            0.1489,
-            0.17,
-            0.1311,
-            0.0,
-            0.0,
-            0.0056,
-            0.0056,
-            0.0267,
-            0.0322,
             0.0,
             0.0,
             0.0,
-            0.0033,
+            0.219,
+            0.231,
+            0.161,
+            0.3375,
+            0.0515,
             0.0,
             0.0,
             0.0,
@@ -52,16 +53,21 @@
             0.0,
             0.0,
             0.0,
-            0.4767
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
           ],
           "most_active_hours_utc": [
             0,
             1,
-            2,
+            3,
+            4,
             5,
-            7,
-            8,
-            23
+            6,
+            7
           ]
         },
         "leverage_profile": {
@@ -69,17 +75,972 @@
         },
         "entry_exit_style": {
           "order_type_ratio": {
-            "market": 1.0,
-            "limit": 0.0
+            "market": 0.983,
+            "limit": 0.017
+          },
+          "win_rate": 0
+        },
+        "hold_duration": {
+          "overall_minutes": {},
+          "distribution_buckets": {}
+        }
+      }
+    },
+    {
+      "wallet": "0x47472cd62c99b8b5ce7e84e733515133e9aec0bd",
+      "score": 0.5851,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.9229,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 0.9973,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:49:20.965644+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "0G",
+            "@107",
+            "@188",
+            "@496",
+            "AERO",
+            "ARB",
+            "AVAX",
+            "BNB",
+            "BTC",
+            "CC",
+            "CRV",
+            "DOGE",
+            "ENA",
+            "ETH",
+            "ETHFI",
+            "FARTCOIN",
+            "GRAM",
+            "HYPE",
+            "LINK",
+            "LIT",
+            "LTC",
+            "MON",
+            "MORPHO",
+            "NEAR",
+            "ONDO",
+            "PAXG",
+            "PUMP",
+            "SKY",
+            "SOL",
+            "SUI",
+            "TRX",
+            "WLD",
+            "WLFI",
+            "XLM",
+            "XMR",
+            "XRP",
+            "ZRO",
+            "io:ANTH",
+            "io:OAI",
+            "io:PRL",
+            "xyz:BOT",
+            "xyz:CAMBRICON",
+            "xyz:COIN",
+            "xyz:CXMT",
+            "xyz:DELL",
+            "xyz:DRAM",
+            "xyz:KIOXIA",
+            "xyz:KORU",
+            "xyz:KSTR",
+            "xyz:LITE",
+            "xyz:META",
+            "xyz:MRNA",
+            "xyz:MRVL",
+            "xyz:MSTR",
+            "xyz:NATGAS",
+            "xyz:PLTR",
+            "xyz:SKHX",
+            "xyz:SKHY",
+            "xyz:SMSN",
+            "xyz:SOXL",
+            "xyz:SOXS",
+            "xyz:TQQQ"
+          ],
+          "coin_frequency": {
+            "ZRO": 0.164,
+            "@496": 0.0715,
+            "LIT": 0.0635,
+            "io:ANTH": 0.0575,
+            "xyz:SKHY": 0.0485,
+            "SKY": 0.047,
+            "io:PRL": 0.0465,
+            "HYPE": 0.0465,
+            "XMR": 0.0405,
+            "ETH": 0.036,
+            "xyz:LITE": 0.035,
+            "WLFI": 0.0325,
+            "xyz:CXMT": 0.0275,
+            "xyz:PLTR": 0.0265,
+            "xyz:SKHX": 0.024,
+            "CC": 0.0215,
+            "xyz:KIOXIA": 0.021,
+            "xyz:MRNA": 0.012,
+            "xyz:COIN": 0.012,
+            "XLM": 0.012,
+            "xyz:MRVL": 0.0115,
+            "xyz:MSTR": 0.0115,
+            "AERO": 0.0105,
+            "xyz:KSTR": 0.0095,
+            "ENA": 0.0085,
+            "xyz:META": 0.008,
+            "xyz:DRAM": 0.008,
+            "ARB": 0.0075,
+            "GRAM": 0.0065,
+            "MON": 0.006,
+            "TRX": 0.006,
+            "xyz:NATGAS": 0.006,
+            "ETHFI": 0.0055,
+            "PAXG": 0.005,
+            "xyz:BOT": 0.004,
+            "ONDO": 0.0035,
+            "xyz:SOXS": 0.0035,
+            "xyz:DELL": 0.0035,
+            "@107": 0.003,
+            "PUMP": 0.003,
+            "xyz:SMSN": 0.0025,
+            "CRV": 0.002,
+            "xyz:TQQQ": 0.002,
+            "io:OAI": 0.0015,
+            "LINK": 0.0015,
+            "0G": 0.0015,
+            "xyz:CAMBRICON": 0.0015,
+            "WLD": 0.0015,
+            "NEAR": 0.001,
+            "MORPHO": 0.001,
+            "SUI": 0.001,
+            "AVAX": 0.001,
+            "xyz:SOXL": 0.001,
+            "xyz:KORU": 0.001,
+            "FARTCOIN": 0.0005,
+            "@188": 0.0005,
+            "LTC": 0.0005,
+            "XRP": 0.0005,
+            "DOGE": 0.0005,
+            "SOL": 0.0005,
+            "BNB": 0.0005,
+            "BTC": 0.0005
+          },
+          "top_5_by_volume": [
+            "HYPE",
+            "xyz:SKHY",
+            "ETH",
+            "ZRO",
+            "xyz:SKHX"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.0,
+            0.0,
+            0.0985,
+            0.218,
+            0.2305,
+            0.1755,
+            0.1605,
+            0.117,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "most_active_hours_utc": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "leverage_profile": {
+          "overall": {
+            "mean": 7.61,
+            "median": 5.0,
+            "max": 40.0
+          }
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 0.931,
+            "limit": 0.069
+          },
+          "win_rate": 0.6154
+        },
+        "hold_duration": {
+          "overall_minutes": {
+            "mean": 39.0,
+            "median": 16.8,
+            "p25": 3.6,
+            "p75": 48.7
+          },
+          "distribution_buckets": {
+            "under_1h": 0.7846,
+            "1h_to_4h": 0.2154,
+            "4h_to_24h": 0.0,
+            "1d_to_7d": 0.0,
+            "over_7d": 0.0
+          }
+        }
+      }
+    },
+    {
+      "wallet": "0x5986347c1d0133d02d307f08bb1efd44c2eb89d9",
+      "score": 0.522,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.7611,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 0.9933,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:52:34.464598+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "BTC",
+            "ETH"
+          ],
+          "coin_frequency": {
+            "ETH": 0.5715,
+            "BTC": 0.4285
+          },
+          "top_5_by_volume": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.0,
+            0.0,
+            0.0205,
+            0.1265,
+            0.3145,
+            0.127,
+            0.046,
+            0.0,
+            0.0,
+            0.0,
+            0.06,
+            0.0,
+            0.0765,
+            0.103,
+            0.0,
+            0.126,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "most_active_hours_utc": [
+            3,
+            4,
+            5,
+            10,
+            12,
+            13,
+            15
+          ]
+        },
+        "leverage_profile": {
+          "overall": {
+            "mean": 20.0,
+            "median": 15.0,
+            "max": 40.0
+          }
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 0.8955,
+            "limit": 0.1045
+          },
+          "win_rate": 0.0
+        },
+        "hold_duration": {
+          "overall_minutes": {
+            "mean": 163.3,
+            "median": 88.9,
+            "p25": 48.0,
+            "p75": 157.0
+          },
+          "distribution_buckets": {
+            "under_1h": 0.375,
+            "1h_to_4h": 0.5,
+            "4h_to_24h": 0.125,
+            "1d_to_7d": 0.0,
+            "over_7d": 0.0
+          }
+        }
+      }
+    },
+    {
+      "wallet": "0xeb603a9c1b29f14ad3bc11beee6af422de1c719e",
+      "score": 0.4811,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.6508,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 1.0,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:54:02.574809+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "@107",
+            "BTC",
+            "XRP"
+          ],
+          "coin_frequency": {
+            "BTC": 0.8155,
+            "XRP": 0.184,
+            "@107": 0.0005
+          },
+          "top_5_by_volume": [
+            "BTC",
+            "XRP",
+            "@107"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.0745,
+            0.033,
+            0.0535,
+            0.0935,
+            0.2565,
+            0.131,
+            0.006,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.004,
+            0.006,
+            0.0875,
+            0.0,
+            0.017,
+            0.0,
+            0.0,
+            0.0455,
+            0.0,
+            0.192,
+            0.0,
+            0.0
+          ],
+          "most_active_hours_utc": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            14,
+            21
+          ]
+        },
+        "leverage_profile": {
+          "overall": {}
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 0.995,
+            "limit": 0.005
+          },
+          "win_rate": 0.3636
+        },
+        "hold_duration": {
+          "overall_minutes": {
+            "mean": 51.9,
+            "median": 4.1,
+            "p25": 1.0,
+            "p75": 18.2
+          },
+          "distribution_buckets": {
+            "under_1h": 0.8788,
+            "1h_to_4h": 0.0606,
+            "4h_to_24h": 0.0606,
+            "1d_to_7d": 0.0,
+            "over_7d": 0.0
+          }
+        }
+      }
+    },
+    {
+      "wallet": "0x87f36777f22548787af3a2ad3605e3d48288b928",
+      "score": 0.4716,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.631,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 0.9919,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:49:07.006062+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "BTC",
+            "ETH"
+          ],
+          "coin_frequency": {
+            "ETH": 0.739,
+            "BTC": 0.261
+          },
+          "top_5_by_volume": [
+            "ETH",
+            "BTC"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.097,
+            0.0285,
+            0.0565,
+            0.049,
+            0.1405,
+            0.1385,
+            0.0935,
+            0.0255,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.058,
+            0.0,
+            0.0,
+            0.044,
+            0.218,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.051
+          ],
+          "most_active_hours_utc": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            13,
+            17
+          ]
+        },
+        "leverage_profile": {
+          "overall": {
+            "mean": 25.0,
+            "median": 25.0,
+            "max": 25.0
+          }
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 0.8865,
+            "limit": 0.1135
+          },
+          "win_rate": 0.1053
+        },
+        "hold_duration": {
+          "overall_minutes": {
+            "mean": 57.8,
+            "median": 19.3,
+            "p25": 6.4,
+            "p75": 38.0
+          },
+          "distribution_buckets": {
+            "under_1h": 0.8421,
+            "1h_to_4h": 0.0526,
+            "4h_to_24h": 0.1053,
+            "1d_to_7d": 0.0,
+            "over_7d": 0.0
+          }
+        }
+      }
+    },
+    {
+      "wallet": "0x4044570e13b5184f7eb2709de25a4eb766a4794c",
+      "score": 0.4521,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.5868,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 0.9813,
+        "hold_duration": 0.0
+      },
+      "fills_count": 592,
+      "scanned_at": "2026-11-30T05:48:53.012308+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "BTC",
+            "HYPE",
+            "XMR"
+          ],
+          "coin_frequency": {
+            "BTC": 0.7382,
+            "XMR": 0.1368,
+            "HYPE": 0.125
+          },
+          "top_5_by_volume": [
+            "BTC",
+            "HYPE",
+            "XMR"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.0,
+            0.0,
+            0.0034,
+            0.0524,
+            0.0,
+            0.3159,
+            0.1081,
+            0.0,
+            0.0,
+            0.0,
+            0.1503,
+            0.0,
+            0.0,
+            0.0034,
+            0.0338,
+            0.0034,
+            0.0,
+            0.0389,
+            0.0017,
+            0.049,
+            0.1706,
+            0.0,
+            0.049,
+            0.0203
+          ],
+          "most_active_hours_utc": [
+            3,
+            5,
+            6,
+            10,
+            19,
+            20,
+            22
+          ]
+        },
+        "leverage_profile": {
+          "overall": {
+            "mean": 20.0,
+            "median": 20.0,
+            "max": 20.0
+          }
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 0.8361,
+            "limit": 0.1639
+          },
+          "win_rate": 0
+        },
+        "hold_duration": {
+          "overall_minutes": {},
+          "distribution_buckets": {}
+        }
+      }
+    },
+    {
+      "wallet": "0xf382f419448b471da26225c4f849bb240be5578c",
+      "score": 0.4458,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.5607,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 0.9975,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:44:40.693111+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "BTC",
+            "xyz:AAPL"
+          ],
+          "coin_frequency": {
+            "BTC": 0.9925,
+            "xyz:AAPL": 0.0075
+          },
+          "top_5_by_volume": [
+            "BTC",
+            "xyz:AAPL"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3465,
+            0.198,
+            0.017,
+            0.1775,
+            0.261,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "most_active_hours_utc": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "leverage_profile": {
+          "overall": {}
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 0.934,
+            "limit": 0.066
           },
           "win_rate": 0.3333
         },
         "hold_duration": {
           "overall_minutes": {
-            "mean": 7.4,
-            "median": 3.3,
-            "p25": 2.0,
-            "p75": 8.0
+            "mean": 76.8,
+            "median": 7.4,
+            "p25": 5.9,
+            "p75": 113.0
+          },
+          "distribution_buckets": {
+            "under_1h": 0.6667,
+            "1h_to_4h": 0.3333,
+            "4h_to_24h": 0.0,
+            "1d_to_7d": 0.0,
+            "over_7d": 0.0
+          }
+        }
+      }
+    },
+    {
+      "wallet": "0xebbfdaeca588daacd9ea2d79e289dcd9774f5d5b",
+      "score": 0.4386,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.5802,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 0.9338,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:53:17.199232+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "XMR",
+            "xyz:CL",
+            "xyz:PLATINUM"
+          ],
+          "coin_frequency": {
+            "xyz:CL": 0.7805,
+            "xyz:PLATINUM": 0.152,
+            "XMR": 0.0675
+          },
+          "top_5_by_volume": [
+            "xyz:CL",
+            "xyz:PLATINUM",
+            "XMR"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.124,
+            0.1595,
+            0.0,
+            0.0515,
+            0.0,
+            0.1395,
+            0.2525,
+            0.0,
+            0.046,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.108,
+            0.0675,
+            0.0095,
+            0.042,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "most_active_hours_utc": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            15,
+            16
+          ]
+        },
+        "leverage_profile": {
+          "overall": {}
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 0.723,
+            "limit": 0.277
+          },
+          "win_rate": 0.3333
+        },
+        "hold_duration": {
+          "overall_minutes": {
+            "mean": 336.5,
+            "median": 150.8,
+            "p25": 66.0,
+            "p75": 392.0
+          },
+          "distribution_buckets": {
+            "under_1h": 0.3333,
+            "1h_to_4h": 0.3333,
+            "4h_to_24h": 0.3333,
+            "1d_to_7d": 0.0,
+            "over_7d": 0.0
+          }
+        }
+      }
+    },
+    {
+      "wallet": "0x2ceec6b106c30381ece4a891a5c3ade602e22724",
+      "score": 0.4253,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.5058,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 1.0,
+        "hold_duration": 0.0
+      },
+      "fills_count": 1690,
+      "scanned_at": "2026-11-30T05:47:03.292759+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "BTC",
+            "ETH"
+          ],
+          "coin_frequency": {
+            "BTC": 0.5331,
+            "ETH": 0.4669
+          },
+          "top_5_by_volume": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.0,
+            0.0,
+            0.1231,
+            0.042,
+            0.1757,
+            0.0527,
+            0.0876,
+            0.0,
+            0.158,
+            0.142,
+            0.0,
+            0.0,
+            0.0,
+            0.042,
+            0.168,
+            0.0065,
+            0.0012,
+            0.0,
+            0.0,
+            0.0,
+            0.0012,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "most_active_hours_utc": [
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            14
+          ]
+        },
+        "leverage_profile": {
+          "overall": {
+            "mean": 40.0,
+            "median": 40.0,
+            "max": 40.0
+          }
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 0.9994,
+            "limit": 0.0006
+          },
+          "win_rate": 0.3333
+        },
+        "hold_duration": {
+          "overall_minutes": {
+            "mean": 1187.1,
+            "median": 232.1,
+            "p25": 52.0,
+            "p75": 957.2
+          },
+          "distribution_buckets": {
+            "under_1h": 0.3333,
+            "1h_to_4h": 0.1667,
+            "4h_to_24h": 0.3333,
+            "1d_to_7d": 0.1667,
+            "over_7d": 0.0
+          }
+        }
+      }
+    },
+    {
+      "wallet": "0xaeaab54bbf65bfd6efed7d2eb68372298e3c2416",
+      "score": 0.4237,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.5016,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 0.9999,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:46:42.117975+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "xyz:META",
+            "xyz:NBIS",
+            "xyz:NVDA",
+            "xyz:TSLA"
+          ],
+          "coin_frequency": {
+            "xyz:TSLA": 0.393,
+            "xyz:NVDA": 0.3575,
+            "xyz:NBIS": 0.14,
+            "xyz:META": 0.1095
+          },
+          "top_5_by_volume": [
+            "xyz:NVDA",
+            "xyz:TSLA",
+            "xyz:META",
+            "xyz:NBIS"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.9485,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.016,
+            0.0355,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "most_active_hours_utc": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            14,
+            15
+          ]
+        },
+        "leverage_profile": {
+          "overall": {}
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 0.984,
+            "limit": 0.016
+          },
+          "win_rate": 1.0
+        },
+        "hold_duration": {
+          "overall_minutes": {
+            "mean": 47.6,
+            "median": 47.6,
+            "p25": 47.6,
+            "p75": 47.6
           },
           "distribution_buckets": {
             "under_1h": 1.0,
@@ -92,448 +1053,118 @@
       }
     },
     {
-      "wallet": "0xe1d39d2b30da977d470e0652239372b7ad4b7766",
-      "score": 0.5308,
+      "wallet": "0x6e5cdf7be2883c31a7657350ddf997cbfb1addff",
+      "score": 0.4221,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.9149,
+        "timing_profile": 0.4978,
         "leverage_profile": 0.0,
-        "entry_exit_style": 0.7752,
+        "entry_exit_style": 0.9996,
         "hold_duration": 0.0
       },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:38:20.719297+00:00",
+      "fills_count": 1911,
+      "scanned_at": "2026-11-30T05:53:40.713534+00:00",
       "fingerprint": {
         "asset_preferences": {
           "coins_traded": [
             "BTC",
-            "xyz:ANT",
-            "xyz:DRAM",
+            "ETH",
             "xyz:NVDA",
-            "xyz:SKHX"
+            "xyz:SPCX"
           ],
           "coin_frequency": {
-            "xyz:SKHX": 0.496,
-            "xyz:NVDA": 0.265,
-            "xyz:DRAM": 0.134,
-            "xyz:ANT": 0.0595,
-            "BTC": 0.0455
-          },
-          "top_5_by_volume": [
-            "xyz:SKHX",
-            "xyz:NVDA",
-            "BTC",
-            "xyz:DRAM",
-            "xyz:ANT"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.2575,
-            0.207,
-            0.107,
-            0.0865,
-            0.056,
-            0.09,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.196
-          ],
-          "most_active_hours_utc": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            23
-          ]
-        },
-        "leverage_profile": {
-          "overall": {}
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 0.551,
-            "limit": 0.449
-          },
-          "win_rate": 0.2308
-        },
-        "hold_duration": {
-          "overall_minutes": {
-            "mean": 25.4,
-            "median": 19.2,
-            "p25": 3.3,
-            "p75": 24.8
-          },
-          "distribution_buckets": {
-            "under_1h": 0.8462,
-            "1h_to_4h": 0.1538,
-            "4h_to_24h": 0.0,
-            "1d_to_7d": 0.0,
-            "over_7d": 0.0
-          }
-        }
-      }
-    },
-    {
-      "wallet": "0x92fd0c9cb2dcd03f4f21c2d3c5c7462379663bec",
-      "score": 0.5201,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.7522,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:42:22.620694+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "xyz:AMAT",
-            "xyz:AMD",
-            "xyz:ARM",
-            "xyz:ASML",
-            "xyz:AVGO",
-            "xyz:CBRS",
-            "xyz:CXMT",
-            "xyz:DRAM",
-            "xyz:INTC",
-            "xyz:KIOXIA",
-            "xyz:MRVL",
-            "xyz:MU",
-            "xyz:NVDA",
-            "xyz:QCOM",
-            "xyz:SKHX",
-            "xyz:SKHY",
-            "xyz:SMSN",
-            "xyz:SNDK",
-            "xyz:SOXL",
-            "xyz:TSM",
-            "xyz:WDC"
-          ],
-          "coin_frequency": {
-            "xyz:DRAM": 0.2005,
-            "xyz:SMSN": 0.114,
-            "xyz:WDC": 0.1075,
-            "xyz:MU": 0.074,
-            "xyz:KIOXIA": 0.0685,
-            "xyz:CXMT": 0.066,
-            "xyz:SKHX": 0.0645,
-            "xyz:SNDK": 0.0605,
-            "xyz:AVGO": 0.0445,
-            "xyz:SOXL": 0.039,
-            "xyz:AMD": 0.026,
-            "xyz:QCOM": 0.024,
-            "xyz:INTC": 0.022,
-            "xyz:TSM": 0.0215,
-            "xyz:AMAT": 0.017,
-            "xyz:NVDA": 0.0125,
-            "xyz:MRVL": 0.01,
-            "xyz:ASML": 0.0095,
-            "xyz:ARM": 0.0065,
-            "xyz:SKHY": 0.0065,
-            "xyz:CBRS": 0.0055
-          },
-          "top_5_by_volume": [
-            "xyz:DRAM",
-            "xyz:MU",
-            "xyz:SMSN",
-            "xyz:SKHX",
-            "xyz:SOXL"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.4865,
-            0.418,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0955
-          ],
-          "most_active_hours_utc": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            23
-          ]
-        },
-        "leverage_profile": {
-          "overall": {}
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 1.0,
-            "limit": 0.0
-          },
-          "win_rate": 0.3158
-        },
-        "hold_duration": {
-          "overall_minutes": {
-            "mean": 49.4,
-            "median": 71.8,
-            "p25": 0.3,
-            "p75": 72.1
-          },
-          "distribution_buckets": {
-            "under_1h": 0.3158,
-            "1h_to_4h": 0.6842,
-            "4h_to_24h": 0.0,
-            "1d_to_7d": 0.0,
-            "over_7d": 0.0
-          }
-        }
-      }
-    },
-    {
-      "wallet": "0x345359af77917c494f4282f389b534d64e1cb323",
-      "score": 0.5162,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.742,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 32,
-      "scanned_at": "2026-11-29T23:46:10.096991+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "BTC",
-            "io:NVDA"
-          ],
-          "coin_frequency": {
-            "BTC": 0.5,
-            "io:NVDA": 0.5
+            "BTC": 0.7938,
+            "ETH": 0.1068,
+            "xyz:SPCX": 0.0921,
+            "xyz:NVDA": 0.0073
           },
           "top_5_by_volume": [
             "BTC",
-            "io:NVDA"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.0,
-            0.5625,
-            0.0938,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0625,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.2812
-          ],
-          "most_active_hours_utc": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            14,
-            23
-          ]
-        },
-        "leverage_profile": {
-          "overall": {}
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 1.0,
-            "limit": 0.0
-          },
-          "win_rate": 0.0
-        },
-        "hold_duration": {
-          "overall_minutes": {
-            "mean": 451.2,
-            "median": 451.2,
-            "p25": 300.6,
-            "p75": 601.8
-          },
-          "distribution_buckets": {
-            "under_1h": 0.0,
-            "1h_to_4h": 0.5,
-            "4h_to_24h": 0.5,
-            "1d_to_7d": 0.0,
-            "over_7d": 0.0
-          }
-        }
-      }
-    },
-    {
-      "wallet": "0x0e4b10c58ef0b99a4bfcf22babee2444ba35d29b",
-      "score": 0.5115,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.7298,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:46:24.290727+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "@142",
-            "BTC",
-            "ZEC",
-            "xyz:ANT",
-            "xyz:NVDA",
+            "ETH",
             "xyz:SPCX",
-            "xyz:TSLA"
-          ],
-          "coin_frequency": {
-            "ZEC": 0.2335,
-            "xyz:SPCX": 0.219,
-            "BTC": 0.206,
-            "xyz:ANT": 0.1705,
-            "xyz:NVDA": 0.091,
-            "xyz:TSLA": 0.0795,
-            "@142": 0.0005
-          },
-          "top_5_by_volume": [
-            "BTC",
-            "xyz:SPCX",
-            "xyz:ANT",
-            "ZEC",
             "xyz:NVDA"
           ]
         },
         "timing_profile": {
           "hourly_distribution": [
-            0.2595,
-            0.1225,
-            0.0285,
+            0.0147,
+            0.0037,
+            0.0827,
+            0.0544,
+            0.0764,
+            0.0738,
+            0.0649,
+            0.0016,
+            0.0021,
             0.0,
+            0.0042,
             0.0,
-            0.0065,
-            0.02,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.1125,
-            0.0775,
-            0.079,
-            0.051,
-            0.0,
-            0.0785,
-            0.0185,
-            0.0,
-            0.0185,
-            0.1275
+            0.0576,
+            0.044,
+            0.1376,
+            0.0952,
+            0.0795,
+            0.0712,
+            0.046,
+            0.0188,
+            0.0173,
+            0.0047,
+            0.034,
+            0.0157
           ],
           "most_active_hours_utc": [
-            0,
-            1,
+            2,
+            4,
+            5,
             14,
             15,
             16,
-            19,
-            23
+            17
           ]
         },
         "leverage_profile": {
           "overall": {
-            "mean": 7.0,
-            "median": 7.0,
-            "max": 10.0
+            "mean": 30.0,
+            "median": 30.0,
+            "max": 30.0
           }
         },
         "entry_exit_style": {
           "order_type_ratio": {
-            "market": 1.0,
-            "limit": 0.0
+            "market": 0.9733,
+            "limit": 0.0267
           },
-          "win_rate": 0.3243
+          "win_rate": 0.5172
         },
         "hold_duration": {
           "overall_minutes": {
-            "mean": 174.1,
-            "median": 21.7,
-            "p25": 11.7,
-            "p75": 157.2
+            "mean": 245.6,
+            "median": 49.1,
+            "p25": 26.1,
+            "p75": 257.7
           },
           "distribution_buckets": {
-            "under_1h": 0.7027,
-            "1h_to_4h": 0.1351,
-            "4h_to_24h": 0.1622,
-            "1d_to_7d": 0.0,
+            "under_1h": 0.5172,
+            "1h_to_4h": 0.2069,
+            "4h_to_24h": 0.2414,
+            "1d_to_7d": 0.0345,
             "over_7d": 0.0
           }
         }
       }
     },
     {
-      "wallet": "0x577a00a0ee907ee481791049477a3c1fa1470568",
-      "score": 0.505,
+      "wallet": "0x54dbc1fbf6b1cd59807db61109b1d9eb91fd1a04",
+      "score": 0.4196,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.7161,
+        "timing_profile": 0.4909,
         "leverage_profile": 0.0,
-        "entry_exit_style": 0.995,
+        "entry_exit_style": 1.0,
         "hold_duration": 0.0
       },
       "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:38:50.030826+00:00",
+      "scanned_at": "2026-11-30T05:44:34.222364+00:00",
       "fingerprint": {
         "asset_preferences": {
           "coins_traded": [
@@ -548,7 +1179,18 @@
         },
         "timing_profile": {
           "hourly_distribution": [
-            0.5605,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.7545,
+            0.0035,
+            0.007,
+            0.1095,
+            0.006,
+            0.1195,
             0.0,
             0.0,
             0.0,
@@ -560,27 +1202,16 @@
             0.0,
             0.0,
             0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.4395
+            0.0
           ],
           "most_active_hours_utc": [
             0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            23
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
           ]
         },
         "leverage_profile": {
@@ -592,266 +1223,21 @@
         },
         "entry_exit_style": {
           "order_type_ratio": {
-            "market": 0.9085,
-            "limit": 0.0915
+            "market": 0.9995,
+            "limit": 0.0005
           },
-          "win_rate": 0
-        },
-        "hold_duration": {
-          "overall_minutes": {},
-          "distribution_buckets": {}
-        }
-      }
-    },
-    {
-      "wallet": "0xa7d1af5afed57829182b637d78fedff2def2bcc8",
-      "score": 0.4835,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.6607,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9939,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:45:16.324840+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "xyz:BRENTOIL",
-            "xyz:CL",
-            "xyz:CRWV",
-            "xyz:DRAM",
-            "xyz:MU",
-            "xyz:NBIS",
-            "xyz:SKHX",
-            "xyz:SKHY",
-            "xyz:SMSN",
-            "xyz:SNDK"
-          ],
-          "coin_frequency": {
-            "xyz:CRWV": 0.482,
-            "xyz:NBIS": 0.2445,
-            "xyz:MU": 0.0805,
-            "xyz:SKHY": 0.066,
-            "xyz:SKHX": 0.056,
-            "xyz:SMSN": 0.047,
-            "xyz:CL": 0.009,
-            "xyz:BRENTOIL": 0.006,
-            "xyz:DRAM": 0.005,
-            "xyz:SNDK": 0.004
-          },
-          "top_5_by_volume": [
-            "xyz:CRWV",
-            "xyz:NBIS",
-            "xyz:MU",
-            "xyz:SMSN",
-            "xyz:SKHY"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.0,
-            0.5045,
-            0.313,
-            0.0575,
-            0.036,
-            0.0575,
-            0.0315,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "most_active_hours_utc": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6
-          ]
-        },
-        "leverage_profile": {
-          "overall": {
-            "mean": 3.0,
-            "median": 3.0,
-            "max": 3.0
-          }
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 0.9,
-            "limit": 0.1
-          },
-          "win_rate": 0.4348
+          "win_rate": 1.0
         },
         "hold_duration": {
           "overall_minutes": {
-            "mean": 61.0,
-            "median": 37.9,
-            "p25": 6.0,
-            "p75": 75.9
+            "mean": 23.3,
+            "median": 2.8,
+            "p25": 2.1,
+            "p75": 5.9
           },
           "distribution_buckets": {
-            "under_1h": 0.6087,
-            "1h_to_4h": 0.3478,
-            "4h_to_24h": 0.0435,
-            "1d_to_7d": 0.0,
-            "over_7d": 0.0
-          }
-        }
-      }
-    },
-    {
-      "wallet": "0x345e9d43c865d6ba40d2e38194e0ff881b9c292c",
-      "score": 0.4812,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.6511,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:39:01.041399+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "xyz:AAPL",
-            "xyz:AMAT",
-            "xyz:AMD",
-            "xyz:AMZN",
-            "xyz:ARM",
-            "xyz:ASML",
-            "xyz:AVGO",
-            "xyz:CRWD",
-            "xyz:GOOGL",
-            "xyz:INTC",
-            "xyz:META",
-            "xyz:MRVL",
-            "xyz:MSFT",
-            "xyz:MU",
-            "xyz:NFLX",
-            "xyz:NVDA",
-            "xyz:PLTR",
-            "xyz:QCOM",
-            "xyz:SNDK",
-            "xyz:SOXL",
-            "xyz:SP500",
-            "xyz:SPCX",
-            "xyz:TSLA",
-            "xyz:TSM"
-          ],
-          "coin_frequency": {
-            "xyz:NVDA": 0.0625,
-            "xyz:AVGO": 0.062,
-            "xyz:AMD": 0.0585,
-            "xyz:MSFT": 0.058,
-            "xyz:AMZN": 0.0575,
-            "xyz:INTC": 0.056,
-            "xyz:GOOGL": 0.0555,
-            "xyz:QCOM": 0.05,
-            "xyz:AAPL": 0.0495,
-            "xyz:MRVL": 0.0475,
-            "xyz:TSLA": 0.047,
-            "xyz:MU": 0.0465,
-            "xyz:ASML": 0.0465,
-            "xyz:AMAT": 0.046,
-            "xyz:CRWD": 0.044,
-            "xyz:TSM": 0.028,
-            "xyz:META": 0.026,
-            "xyz:SOXL": 0.0255,
-            "xyz:ARM": 0.025,
-            "xyz:SPCX": 0.024,
-            "xyz:PLTR": 0.0235,
-            "xyz:SP500": 0.0235,
-            "xyz:NFLX": 0.019,
-            "xyz:SNDK": 0.0185
-          },
-          "top_5_by_volume": [
-            "xyz:AAPL",
-            "xyz:MSFT",
-            "xyz:NVDA",
-            "xyz:SP500",
-            "xyz:GOOGL"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.342,
-            0.658,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "most_active_hours_utc": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6
-          ]
-        },
-        "leverage_profile": {
-          "overall": {
-            "mean": 2.0,
-            "median": 2.0,
-            "max": 2.0
-          }
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 0.999,
-            "limit": 0.001
-          },
-          "win_rate": 0.2222
-        },
-        "hold_duration": {
-          "overall_minutes": {
-            "mean": 43.5,
-            "median": 43.5,
-            "p25": 43.4,
-            "p75": 43.6
-          },
-          "distribution_buckets": {
-            "under_1h": 1.0,
-            "1h_to_4h": 0.0,
+            "under_1h": 0.8571,
+            "1h_to_4h": 0.1429,
             "4h_to_24h": 0.0,
             "1d_to_7d": 0.0,
             "over_7d": 0.0
@@ -860,48 +1246,590 @@
       }
     },
     {
-      "wallet": "0xebe126adabe1a8f08d3ce53b45e7cc994ca14070",
-      "score": 0.4743,
+      "wallet": "0xbf2a12006918a9118368910b047291e440c2d457",
+      "score": 0.4048,
       "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.6817,
+        "asset_preferences": 0.0435,
+        "timing_profile": 0.4497,
         "leverage_profile": 0.0,
-        "entry_exit_style": 0.9191,
+        "entry_exit_style": 0.9323,
         "hold_duration": 0.0
       },
       "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:41:56.295523+00:00",
+      "scanned_at": "2026-11-30T05:54:48.624282+00:00",
       "fingerprint": {
         "asset_preferences": {
           "coins_traded": [
-            "xyz:BOT",
-            "xyz:BRENTOIL",
-            "xyz:COPPER",
-            "xyz:QNT",
-            "xyz:SKHX"
+            "#14880",
+            "#394001",
+            "#403431",
+            "#414130",
+            "@182",
+            "HYPE",
+            "TRUMP",
+            "ZEC",
+            "xyz:ANT",
+            "xyz:BE",
+            "xyz:CBRS",
+            "xyz:DELL",
+            "xyz:INTC",
+            "xyz:MRVL",
+            "xyz:MU",
+            "xyz:NVDA",
+            "xyz:SILVER",
+            "xyz:SKHY",
+            "xyz:SNDK",
+            "xyz:SP500",
+            "xyz:SPCX",
+            "xyz:TTWO",
+            "xyz:XYZ100"
           ],
           "coin_frequency": {
-            "xyz:SKHX": 0.61,
-            "xyz:COPPER": 0.202,
-            "xyz:BRENTOIL": 0.1765,
-            "xyz:BOT": 0.0105,
-            "xyz:QNT": 0.001
+            "xyz:MU": 0.262,
+            "xyz:SNDK": 0.1655,
+            "xyz:MRVL": 0.1135,
+            "xyz:NVDA": 0.0805,
+            "ZEC": 0.0805,
+            "HYPE": 0.057,
+            "xyz:XYZ100": 0.037,
+            "#394001": 0.0335,
+            "xyz:ANT": 0.0205,
+            "xyz:SKHY": 0.0205,
+            "xyz:SPCX": 0.02,
+            "xyz:DELL": 0.02,
+            "xyz:CBRS": 0.016,
+            "xyz:BE": 0.0135,
+            "xyz:TTWO": 0.013,
+            "xyz:INTC": 0.0115,
+            "xyz:SILVER": 0.011,
+            "xyz:SP500": 0.008,
+            "TRUMP": 0.0065,
+            "#14880": 0.004,
+            "#414130": 0.004,
+            "@182": 0.0015,
+            "#403431": 0.0005
           },
           "top_5_by_volume": [
-            "xyz:SKHX",
-            "xyz:COPPER",
-            "xyz:BRENTOIL",
-            "xyz:BOT",
-            "xyz:QNT"
+            "xyz:MU",
+            "xyz:XYZ100",
+            "xyz:NVDA",
+            "xyz:SNDK",
+            "xyz:MRVL"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.0235,
+            0.046,
+            0.0155,
+            0.0525,
+            0.0805,
+            0.0665,
+            0.0535,
+            0.0445,
+            0.04,
+            0.157,
+            0.004,
+            0.0105,
+            0.017,
+            0.0325,
+            0.106,
+            0.1375,
+            0.0,
+            0.004,
+            0.01,
+            0.0,
+            0.023,
+            0.0195,
+            0.014,
+            0.0425
+          ],
+          "most_active_hours_utc": [
+            3,
+            4,
+            5,
+            6,
+            9,
+            14,
+            15
+          ]
+        },
+        "leverage_profile": {
+          "overall": {}
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 0.7205,
+            "limit": 0.2795
+          },
+          "win_rate": 0.4203
+        },
+        "hold_duration": {
+          "overall_minutes": {
+            "mean": 166.5,
+            "median": 20.3,
+            "p25": 3.3,
+            "p75": 132.9
+          },
+          "distribution_buckets": {
+            "under_1h": 0.5797,
+            "1h_to_4h": 0.2319,
+            "4h_to_24h": 0.1739,
+            "1d_to_7d": 0.0145,
+            "over_7d": 0.0
+          }
+        }
+      }
+    },
+    {
+      "wallet": "0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d",
+      "score": 0.3998,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.4396,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 1.0,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:43:43.591378+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "BTC"
+          ],
+          "coin_frequency": {
+            "BTC": 1.0
+          },
+          "top_5_by_volume": [
+            "BTC"
           ]
         },
         "timing_profile": {
           "hourly_distribution": [
             0.0,
-            0.532,
-            0.468,
             0.0,
             0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.6445,
+            0.0,
+            0.3555,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "most_active_hours_utc": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            8
+          ]
+        },
+        "leverage_profile": {
+          "overall": {}
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 1.0,
+            "limit": 0.0
+          },
+          "win_rate": 0.0
+        },
+        "hold_duration": {
+          "overall_minutes": {
+            "mean": 87.2,
+            "median": 87.2,
+            "p25": 87.2,
+            "p75": 87.2
+          },
+          "distribution_buckets": {
+            "under_1h": 0.0,
+            "1h_to_4h": 1.0,
+            "4h_to_24h": 0.0,
+            "1d_to_7d": 0.0,
+            "over_7d": 0.0
+          }
+        }
+      }
+    },
+    {
+      "wallet": "0x31ca8395cf837de08b24da3f660e77761dfb974b",
+      "score": 0.3974,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.4475,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 0.9763,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:48:10.619900+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "0G",
+            "2Z",
+            "AAVE",
+            "ACE",
+            "ADA",
+            "AERO",
+            "AIXBT",
+            "ALGO",
+            "ALT",
+            "ANIME",
+            "APE",
+            "APEX",
+            "APT",
+            "AR",
+            "ARB",
+            "ASTER",
+            "ATOM",
+            "AVAX",
+            "AVNT",
+            "AXS",
+            "AZTEC",
+            "BABY",
+            "BCH",
+            "BERA",
+            "BIGTIME",
+            "BIO",
+            "BLUR",
+            "BNB",
+            "BOME",
+            "BRETT",
+            "BSV",
+            "BTC",
+            "CAKE",
+            "CASHCAT",
+            "CC",
+            "CFX",
+            "CHIP",
+            "COMP",
+            "CRV",
+            "DASH",
+            "DOGE",
+            "DOT",
+            "DYDX",
+            "DYM",
+            "EIGEN",
+            "ENA",
+            "ENS",
+            "ETC",
+            "ETH",
+            "ETHFI",
+            "FARTCOIN",
+            "FET",
+            "FIL",
+            "FOGO",
+            "GALA",
+            "GAS",
+            "GMT",
+            "GMX",
+            "GOAT",
+            "GRASS",
+            "HBAR",
+            "HEMI",
+            "HMSTR",
+            "HYPE",
+            "HYPER",
+            "ICP",
+            "IMX",
+            "INIT",
+            "INJ",
+            "IO",
+            "IOTA",
+            "JTO",
+            "KAITO",
+            "KAS",
+            "LAYER",
+            "LDO",
+            "LINEA",
+            "LINK",
+            "LIT",
+            "LTC",
+            "MANTA",
+            "ME",
+            "MEGA",
+            "MELANIA",
+            "MERL",
+            "MET",
+            "MINA",
+            "MNT",
+            "MON",
+            "MOODENG",
+            "MORPHO",
+            "MOVE",
+            "NEAR",
+            "NEO",
+            "NIL",
+            "NXPC",
+            "ONDO",
+            "OP",
+            "ORDI",
+            "PAXG",
+            "PENDLE",
+            "PENGU",
+            "PEOPLE",
+            "PNUT",
+            "POL",
+            "POLYX",
+            "PONS",
+            "POPCAT",
+            "PROVE",
+            "PURR",
+            "PYTH",
+            "RENDER",
+            "RESOLV",
+            "REZ",
+            "RSR",
+            "RUNE",
+            "S",
+            "SAND",
+            "SEI",
+            "SKR",
+            "SKY",
+            "SNX",
+            "SOL",
+            "SPX",
+            "STABLE",
+            "STBL",
+            "STRK",
+            "STX",
+            "SUI",
+            "SUPER",
+            "SUSHI",
+            "SYRUP",
+            "TAO",
+            "TIA",
+            "TRB",
+            "TRUMP",
+            "TRX",
+            "TURBO",
+            "UMA",
+            "UNI",
+            "USELESS",
+            "USUAL",
+            "VIRTUAL",
+            "W",
+            "WCT",
+            "WIF",
+            "WLFI",
+            "XLM",
+            "XMR",
+            "XPL",
+            "XRP",
+            "YGG",
+            "ZEC",
+            "ZEN",
+            "ZETA",
+            "ZK",
+            "ZORA",
+            "ZRO",
+            "kBONK",
+            "kFLOKI",
+            "kLUNC",
+            "kNEIRO",
+            "kPEPE",
+            "kSHIB"
+          ],
+          "coin_frequency": {
+            "WLFI": 0.0315,
+            "SKY": 0.026,
+            "CASHCAT": 0.018,
+            "RESOLV": 0.0175,
+            "kLUNC": 0.0175,
+            "GMX": 0.016,
+            "XMR": 0.0155,
+            "ALGO": 0.0135,
+            "BRETT": 0.0135,
+            "APT": 0.013,
+            "kSHIB": 0.013,
+            "CFX": 0.012,
+            "W": 0.012,
+            "ACE": 0.012,
+            "MINA": 0.012,
+            "USELESS": 0.0115,
+            "SKR": 0.0115,
+            "KAS": 0.011,
+            "TRB": 0.011,
+            "STBL": 0.01,
+            "AXS": 0.01,
+            "BIGTIME": 0.0095,
+            "AIXBT": 0.0095,
+            "ZEC": 0.0095,
+            "ANIME": 0.0095,
+            "SUPER": 0.0095,
+            "INJ": 0.0095,
+            "STRK": 0.009,
+            "INIT": 0.009,
+            "TRX": 0.0085,
+            "ICP": 0.0085,
+            "ATOM": 0.0085,
+            "BCH": 0.0085,
+            "POPCAT": 0.0085,
+            "MNT": 0.0085,
+            "PENGU": 0.0085,
+            "MOVE": 0.008,
+            "GOAT": 0.008,
+            "MORPHO": 0.008,
+            "SNX": 0.008,
+            "SYRUP": 0.008,
+            "ENS": 0.008,
+            "LAYER": 0.0075,
+            "MEGA": 0.0075,
+            "ARB": 0.0075,
+            "AVNT": 0.0075,
+            "PNUT": 0.0075,
+            "GAS": 0.0075,
+            "RUNE": 0.0075,
+            "ZEN": 0.0075,
+            "RSR": 0.007,
+            "XLM": 0.007,
+            "CHIP": 0.007,
+            "FIL": 0.007,
+            "IOTA": 0.007,
+            "GRASS": 0.007,
+            "PENDLE": 0.007,
+            "ME": 0.007,
+            "NEO": 0.007,
+            "kNEIRO": 0.007,
+            "ZRO": 0.007,
+            "TAO": 0.007,
+            "ORDI": 0.0065,
+            "ZORA": 0.0065,
+            "kFLOKI": 0.0065,
+            "IMX": 0.0065,
+            "DOGE": 0.0065,
+            "HYPER": 0.006,
+            "PEOPLE": 0.006,
+            "TIA": 0.006,
+            "CRV": 0.006,
+            "STX": 0.006,
+            "FOGO": 0.006,
+            "FET": 0.006,
+            "MON": 0.006,
+            "ONDO": 0.0055,
+            "CAKE": 0.0055,
+            "SAND": 0.0055,
+            "ETHFI": 0.0055,
+            "DYM": 0.0055,
+            "CC": 0.0055,
+            "GMT": 0.0055,
+            "PROVE": 0.0055,
+            "HYPE": 0.005,
+            "PURR": 0.005,
+            "STABLE": 0.005,
+            "POLYX": 0.005,
+            "ALT": 0.005,
+            "DASH": 0.005,
+            "BABY": 0.005,
+            "NIL": 0.005,
+            "kBONK": 0.005,
+            "ZETA": 0.005,
+            "DYDX": 0.005,
+            "BSV": 0.005,
+            "REZ": 0.0045,
+            "IO": 0.0045,
+            "AR": 0.0045,
+            "LINEA": 0.0045,
+            "MANTA": 0.0045,
+            "SPX": 0.0045,
+            "BIO": 0.0045,
+            "KAITO": 0.0045,
+            "ETC": 0.0045,
+            "JTO": 0.0045,
+            "AVAX": 0.0045,
+            "COMP": 0.0045,
+            "AERO": 0.0045,
+            "MERL": 0.004,
+            "2Z": 0.004,
+            "MOODENG": 0.004,
+            "VIRTUAL": 0.004,
+            "LDO": 0.004,
+            "0G": 0.004,
+            "UMA": 0.004,
+            "SEI": 0.004,
+            "YGG": 0.004,
+            "ASTER": 0.0035,
+            "SUSHI": 0.0035,
+            "USUAL": 0.0035,
+            "HBAR": 0.0035,
+            "XPL": 0.003,
+            "MELANIA": 0.003,
+            "LINK": 0.003,
+            "PYTH": 0.0025,
+            "LTC": 0.0025,
+            "ETH": 0.0025,
+            "BOME": 0.0025,
+            "S": 0.0025,
+            "WIF": 0.0025,
+            "MET": 0.0025,
+            "WCT": 0.0025,
+            "AZTEC": 0.002,
+            "BERA": 0.002,
+            "UNI": 0.002,
+            "POL": 0.002,
+            "NEAR": 0.002,
+            "TRUMP": 0.002,
+            "OP": 0.002,
+            "GALA": 0.002,
+            "FARTCOIN": 0.002,
+            "ADA": 0.002,
+            "NXPC": 0.002,
+            "ZK": 0.0015,
+            "kPEPE": 0.0015,
+            "TURBO": 0.0015,
+            "SUI": 0.0015,
+            "DOT": 0.0015,
+            "PAXG": 0.0015,
+            "PONS": 0.0015,
+            "HEMI": 0.0015,
+            "APE": 0.001,
+            "RENDER": 0.001,
+            "SOL": 0.001,
+            "BNB": 0.001,
+            "EIGEN": 0.001,
+            "ENA": 0.001,
+            "HMSTR": 0.0005,
+            "LIT": 0.0005,
+            "BTC": 0.0005,
+            "AAVE": 0.0005,
+            "BLUR": 0.0005,
+            "XRP": 0.0005,
+            "APEX": 0.0005
+          },
+          "top_5_by_volume": [
+            "SKY",
+            "WLFI",
+            "CASHCAT",
+            "ZEC",
+            "USELESS"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.0,
+            0.0,
+            0.0,
+            0.927,
+            0.073,
             0.0,
             0.0,
             0.0,
@@ -941,17 +1869,17 @@
         },
         "entry_exit_style": {
           "order_type_ratio": {
-            "market": 0.7,
-            "limit": 0.3
+            "market": 0.8185,
+            "limit": 0.1815
           },
-          "win_rate": 0.3333
+          "win_rate": 0.3911
         },
         "hold_duration": {
           "overall_minutes": {
-            "mean": 31.2,
-            "median": 32.4,
-            "p25": 27.5,
-            "p75": 35.4
+            "mean": 3.2,
+            "median": 1.7,
+            "p25": 0.6,
+            "p75": 4.2
           },
           "distribution_buckets": {
             "under_1h": 1.0,
@@ -964,335 +1892,449 @@
       }
     },
     {
-      "wallet": "0xbf2a12006918a9118368910b047291e440c2d457",
-      "score": 0.4717,
+      "wallet": "0xbd697846b0911baeba002a56bdc16f1f332d45fb",
+      "score": 0.3943,
       "dimensions": {
-        "asset_preferences": 0.037,
-        "timing_profile": 0.5985,
+        "asset_preferences": 0.0,
+        "timing_profile": 0.4301,
         "leverage_profile": 0.0,
-        "entry_exit_style": 0.9848,
+        "entry_exit_style": 0.9916,
         "hold_duration": 0.0
       },
       "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:49:00.167775+00:00",
+      "scanned_at": "2026-11-30T05:47:14.864215+00:00",
       "fingerprint": {
         "asset_preferences": {
           "coins_traded": [
-            "#14880",
-            "#393931",
-            "#393960",
-            "#393980",
-            "#394001",
-            "#403430",
-            "#403431",
-            "#414130",
-            "@182",
+            "BTC",
+            "DOGE",
+            "ENA",
+            "ETH",
+            "FARTCOIN",
             "HYPE",
+            "NEAR",
+            "TRUMP",
             "ZEC",
-            "xyz:AAOI",
+            "io:DRAM",
+            "xyz:AMD",
             "xyz:ANT",
             "xyz:CBRS",
+            "xyz:GOLD",
             "xyz:GOOGL",
-            "xyz:INTC",
-            "xyz:IREN",
-            "xyz:JP225",
-            "xyz:META",
-            "xyz:MRVL",
+            "xyz:KIOXIA",
             "xyz:MU",
             "xyz:NVDA",
-            "xyz:SKHY",
+            "xyz:PURRDAT",
+            "xyz:SHAZ",
+            "xyz:SILVER",
+            "xyz:SKHX",
             "xyz:SNDK",
-            "xyz:SPCX",
-            "xyz:TSLA",
-            "xyz:TTWO"
+            "xyz:SOXL",
+            "xyz:XYZ100"
           ],
           "coin_frequency": {
-            "xyz:MU": 0.2105,
-            "xyz:SNDK": 0.1785,
-            "xyz:MRVL": 0.131,
-            "xyz:NVDA": 0.1275,
-            "xyz:ANT": 0.0605,
-            "HYPE": 0.057,
-            "xyz:INTC": 0.0535,
-            "#394001": 0.032,
-            "xyz:CBRS": 0.0255,
-            "xyz:SKHY": 0.0205,
-            "xyz:SPCX": 0.0195,
-            "xyz:TSLA": 0.0135,
-            "xyz:TTWO": 0.013,
-            "xyz:JP225": 0.01,
-            "xyz:GOOGL": 0.0095,
-            "ZEC": 0.0065,
-            "#403431": 0.006,
-            "xyz:IREN": 0.0055,
-            "xyz:META": 0.0045,
-            "#14880": 0.004,
-            "#414130": 0.004,
-            "#403430": 0.003,
-            "xyz:AAOI": 0.0015,
-            "@182": 0.0015,
-            "#393931": 0.0005,
-            "#393960": 0.0005,
-            "#393980": 0.0005
+            "xyz:SOXL": 0.2175,
+            "HYPE": 0.115,
+            "xyz:PURRDAT": 0.0915,
+            "BTC": 0.0605,
+            "xyz:KIOXIA": 0.0565,
+            "xyz:SILVER": 0.0515,
+            "xyz:SHAZ": 0.046,
+            "xyz:GOLD": 0.044,
+            "ETH": 0.0395,
+            "ZEC": 0.032,
+            "NEAR": 0.028,
+            "TRUMP": 0.0255,
+            "xyz:SKHX": 0.0245,
+            "xyz:XYZ100": 0.022,
+            "xyz:ANT": 0.022,
+            "xyz:CBRS": 0.0215,
+            "io:DRAM": 0.017,
+            "xyz:NVDA": 0.0155,
+            "xyz:AMD": 0.0155,
+            "xyz:MU": 0.0145,
+            "FARTCOIN": 0.0145,
+            "xyz:SNDK": 0.0125,
+            "xyz:GOOGL": 0.006,
+            "DOGE": 0.004,
+            "ENA": 0.003
           },
           "top_5_by_volume": [
-            "xyz:MU",
-            "xyz:NVDA",
-            "xyz:SNDK",
-            "xyz:MRVL",
-            "HYPE"
+            "BTC",
+            "xyz:SOXL",
+            "xyz:XYZ100",
+            "xyz:GOLD",
+            "ETH"
           ]
         },
         "timing_profile": {
           "hourly_distribution": [
-            0.043,
-            0.162,
-            0.149,
-            0.077,
-            0.075,
-            0.018,
-            0.0245,
-            0.012,
+            0.0335,
+            0.02,
+            0.038,
+            0.024,
+            0.126,
+            0.085,
+            0.007,
+            0.0065,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0095,
+            0.03,
+            0.0465,
+            0.1725,
+            0.026,
+            0.0945,
+            0.069,
+            0.0905,
+            0.062,
+            0.038,
             0.0185,
-            0.131,
-            0.004,
-            0.0,
-            0.003,
-            0.0,
-            0.096,
-            0.136,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0045,
-            0.0,
-            0.0465
+            0.003
           ],
           "most_active_hours_utc": [
-            1,
-            2,
-            3,
             4,
+            5,
+            15,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        "leverage_profile": {
+          "overall": {}
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 0.8845,
+            "limit": 0.1155
+          },
+          "win_rate": 0.4286
+        },
+        "hold_duration": {
+          "overall_minutes": {
+            "mean": 509.6,
+            "median": 139.5,
+            "p25": 13.6,
+            "p75": 367.9
+          },
+          "distribution_buckets": {
+            "under_1h": 0.3878,
+            "1h_to_4h": 0.3265,
+            "4h_to_24h": 0.1633,
+            "1d_to_7d": 0.1224,
+            "over_7d": 0.0
+          }
+        }
+      }
+    },
+    {
+      "wallet": "0x8d51fc31f628837f7b734ffc35622c6265ad0a29",
+      "score": 0.392,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.4447,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 0.9577,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:53:01.971256+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "BTC",
+            "XRP"
+          ],
+          "coin_frequency": {
+            "BTC": 0.9965,
+            "XRP": 0.0035
+          },
+          "top_5_by_volume": [
+            "BTC",
+            "XRP"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.059,
+            0.0145,
+            0.05,
+            0.0545,
+            0.0415,
+            0.0745,
+            0.0685,
+            0.1465,
+            0.09,
+            0.0885,
+            0.0295,
+            0.0555,
+            0.0285,
+            0.032,
+            0.069,
+            0.092,
+            0.0,
+            0.0005,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0055
+          ],
+          "most_active_hours_utc": [
+            5,
+            6,
+            7,
+            8,
             9,
             14,
             15
           ]
         },
         "leverage_profile": {
-          "overall": {}
+          "overall": {
+            "mean": 40.0,
+            "median": 40.0,
+            "max": 40.0
+          }
         },
         "entry_exit_style": {
           "order_type_ratio": {
-            "market": 0.85,
-            "limit": 0.15
+            "market": 0.769,
+            "limit": 0.231
           },
-          "win_rate": 0.4062
+          "win_rate": 0.2456
         },
         "hold_duration": {
           "overall_minutes": {
-            "mean": 117.9,
-            "median": 14.8,
-            "p25": 3.4,
-            "p75": 92.9
+            "mean": 108.3,
+            "median": 14.7,
+            "p25": 4.6,
+            "p75": 45.2
           },
           "distribution_buckets": {
-            "under_1h": 0.625,
-            "1h_to_4h": 0.2188,
-            "4h_to_24h": 0.1562,
-            "1d_to_7d": 0.0,
+            "under_1h": 0.807,
+            "1h_to_4h": 0.1228,
+            "4h_to_24h": 0.0526,
+            "1d_to_7d": 0.0175,
             "over_7d": 0.0
           }
         }
       }
     },
     {
-      "wallet": "0x8f8b4759dc93ca55bd6997df719f20f581f10f5c",
-      "score": 0.4714,
+      "wallet": "0xc78bcafd8c3cb20046e2e9526d241f27bea7b917",
+      "score": 0.3915,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.626,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9996,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:46:13.818348+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "@107",
-            "AERO",
-            "BTC",
-            "ETH",
-            "HYPE",
-            "xyz:AMD",
-            "xyz:CRWV",
-            "xyz:DRAM",
-            "xyz:GOLD",
-            "xyz:INTC",
-            "xyz:MU",
-            "xyz:NVDA",
-            "xyz:SILVER",
-            "xyz:SOXL",
-            "xyz:SP500",
-            "xyz:XYZ100"
-          ],
-          "coin_frequency": {
-            "HYPE": 0.272,
-            "xyz:INTC": 0.1425,
-            "xyz:MU": 0.1215,
-            "xyz:SP500": 0.1205,
-            "xyz:DRAM": 0.082,
-            "xyz:XYZ100": 0.0695,
-            "ETH": 0.0425,
-            "AERO": 0.0375,
-            "xyz:SOXL": 0.033,
-            "BTC": 0.024,
-            "xyz:CRWV": 0.0175,
-            "@107": 0.016,
-            "xyz:GOLD": 0.011,
-            "xyz:AMD": 0.0065,
-            "xyz:NVDA": 0.0035,
-            "xyz:SILVER": 0.0005
-          },
-          "top_5_by_volume": [
-            "xyz:SP500",
-            "xyz:XYZ100",
-            "HYPE",
-            "ETH",
-            "xyz:MU"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.3045,
-            0.003,
-            0.0,
-            0.0,
-            0.0,
-            0.014,
-            0.043,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.084,
-            0.238,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.015,
-            0.2985
-          ],
-          "most_active_hours_utc": [
-            0,
-            5,
-            6,
-            14,
-            15,
-            22,
-            23
-          ]
-        },
-        "leverage_profile": {
-          "overall": {}
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 0.972,
-            "limit": 0.028
-          },
-          "win_rate": 0.85
-        },
-        "hold_duration": {
-          "overall_minutes": {
-            "mean": 403.8,
-            "median": 223.9,
-            "p25": 13.4,
-            "p75": 877.3
-          },
-          "distribution_buckets": {
-            "under_1h": 0.5,
-            "1h_to_4h": 0.0,
-            "4h_to_24h": 0.5,
-            "1d_to_7d": 0.0,
-            "over_7d": 0.0
-          }
-        }
-      }
-    },
-    {
-      "wallet": "0xb40da15b8cc492fff87d9b1e06bb45769d7e75d9",
-      "score": 0.4711,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.6248,
+        "timing_profile": 0.4179,
         "leverage_profile": 0.0,
         "entry_exit_style": 1.0,
         "hold_duration": 0.0
       },
       "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:41:20.854890+00:00",
+      "scanned_at": "2026-11-30T05:49:48.864572+00:00",
       "fingerprint": {
         "asset_preferences": {
           "coins_traded": [
-            "BNB",
             "BTC",
-            "HYPE",
-            "INJ",
-            "LIT",
+            "ETH",
             "SOL",
-            "SUI",
-            "xyz:CBRS",
-            "xyz:MSTR",
-            "xyz:SNDK"
+            "xyz:ANT"
           ],
           "coin_frequency": {
-            "HYPE": 0.696,
-            "BTC": 0.0905,
-            "LIT": 0.0505,
-            "xyz:MSTR": 0.0375,
-            "BNB": 0.0305,
-            "SUI": 0.03,
-            "xyz:SNDK": 0.025,
-            "INJ": 0.0165,
-            "xyz:CBRS": 0.013,
-            "SOL": 0.0105
+            "SOL": 0.59,
+            "ETH": 0.391,
+            "BTC": 0.0125,
+            "xyz:ANT": 0.0065
           },
           "top_5_by_volume": [
-            "HYPE",
+            "SOL",
+            "ETH",
             "BTC",
-            "BNB",
-            "SUI",
-            "xyz:MSTR"
+            "xyz:ANT"
           ]
         },
         "timing_profile": {
           "hourly_distribution": [
-            0.013,
-            0.566,
-            0.2095,
-            0.1,
-            0.0,
-            0.052,
-            0.0,
-            0.009,
-            0.0,
-            0.0,
-            0.0,
-            0.0505,
             0.0,
             0.0,
             0.0,
             0.0,
+            0.3745,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.089,
+            0.242,
+            0.069,
+            0.0,
+            0.0,
+            0.1005,
+            0.125,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "most_active_hours_utc": [
+            0,
+            4,
+            14,
+            15,
+            16,
+            19,
+            20
+          ]
+        },
+        "leverage_profile": {
+          "overall": {
+            "mean": 10.0,
+            "median": 10.0,
+            "max": 10.0
+          }
+        },
+        "entry_exit_style": {
+          "order_type_ratio": {
+            "market": 1.0,
+            "limit": 0.0
+          },
+          "win_rate": 0.3333
+        },
+        "hold_duration": {
+          "overall_minutes": {
+            "mean": 110.5,
+            "median": 24.8,
+            "p25": 9.2,
+            "p75": 39.0
+          },
+          "distribution_buckets": {
+            "under_1h": 0.8889,
+            "1h_to_4h": 0.0,
+            "4h_to_24h": 0.1111,
+            "1d_to_7d": 0.0,
+            "over_7d": 0.0
+          }
+        }
+      }
+    },
+    {
+      "wallet": "0xf1e79e5cf063073deec9a0d86c178f7cde84d479",
+      "score": 0.3899,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.6439,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 0.6163,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:46:10.930707+00:00",
+      "fingerprint": {
+        "asset_preferences": {
+          "coins_traded": [
+            "GRIFFAIN",
+            "MNT",
+            "USELESS",
+            "VVV",
+            "xyz:AAOI",
+            "xyz:AMD",
+            "xyz:ANT",
+            "xyz:BOT",
+            "xyz:BRENTOIL",
+            "xyz:COIN",
+            "xyz:CRCL",
+            "xyz:DRAM",
+            "xyz:EWZ",
+            "xyz:GLW",
+            "xyz:GOOGL",
+            "xyz:INTC",
+            "xyz:IREN",
+            "xyz:KORU",
+            "xyz:LITE",
+            "xyz:MRNA",
+            "xyz:MSFT",
+            "xyz:MU",
+            "xyz:NBIS",
+            "xyz:NCLD",
+            "xyz:NET",
+            "xyz:NVDA",
+            "xyz:SKHX",
+            "xyz:SMSN",
+            "xyz:SNDK",
+            "xyz:SPCX",
+            "xyz:TTWO",
+            "xyz:ZHIPU"
+          ],
+          "coin_frequency": {
+            "xyz:SKHX": 0.262,
+            "xyz:SNDK": 0.1225,
+            "xyz:MSFT": 0.1135,
+            "USELESS": 0.101,
+            "xyz:BOT": 0.098,
+            "xyz:ZHIPU": 0.0735,
+            "xyz:LITE": 0.0515,
+            "xyz:EWZ": 0.028,
+            "xyz:GLW": 0.0165,
+            "xyz:TTWO": 0.0155,
+            "xyz:NBIS": 0.013,
+            "VVV": 0.0125,
+            "xyz:IREN": 0.0125,
+            "xyz:AAOI": 0.009,
+            "xyz:MRNA": 0.009,
+            "xyz:MU": 0.0065,
+            "xyz:NET": 0.006,
+            "xyz:CRCL": 0.0055,
+            "xyz:INTC": 0.005,
+            "xyz:KORU": 0.005,
+            "xyz:AMD": 0.0045,
+            "xyz:ANT": 0.004,
+            "MNT": 0.004,
+            "GRIFFAIN": 0.0035,
+            "xyz:BRENTOIL": 0.0035,
+            "xyz:SPCX": 0.0035,
+            "xyz:NVDA": 0.003,
+            "xyz:COIN": 0.0025,
+            "xyz:DRAM": 0.002,
+            "xyz:SMSN": 0.002,
+            "xyz:GOOGL": 0.001,
+            "xyz:NCLD": 0.0005
+          },
+          "top_5_by_volume": [
+            "xyz:SKHX",
+            "xyz:MSFT",
+            "xyz:SNDK",
+            "xyz:ZHIPU",
+            "xyz:BOT"
+          ]
+        },
+        "timing_profile": {
+          "hourly_distribution": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.087,
+            0.1535,
+            0.151,
+            0.0695,
+            0.0435,
+            0.0865,
+            0.074,
+            0.0345,
+            0.041,
+            0.034,
+            0.1335,
+            0.092,
             0.0,
             0.0,
             0.0,
@@ -1303,272 +2345,40 @@
             0.0
           ],
           "most_active_hours_utc": [
-            0,
-            1,
-            2,
-            3,
+            4,
             5,
-            7,
-            11
-          ]
-        },
-        "leverage_profile": {
-          "overall": {
-            "mean": 9.64,
-            "median": 5.0,
-            "max": 40.0
-          }
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 1.0,
-            "limit": 0.0
-          },
-          "win_rate": 0.75
-        },
-        "hold_duration": {
-          "overall_minutes": {
-            "mean": 235.1,
-            "median": 137.9,
-            "p25": 119.8,
-            "p75": 253.2
-          },
-          "distribution_buckets": {
-            "under_1h": 0.0,
-            "1h_to_4h": 0.75,
-            "4h_to_24h": 0.25,
-            "1d_to_7d": 0.0,
-            "over_7d": 0.0
-          }
-        }
-      }
-    },
-    {
-      "wallet": "0x538d89d131b56c7736be4e2eeedc3c51463980de",
-      "score": 0.4695,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.6208,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9997,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:46:14.967943+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "ETH",
-            "HYPE",
-            "SKY",
-            "WLD",
-            "ZEC",
-            "xyz:NBIS",
-            "xyz:SOXS"
-          ],
-          "coin_frequency": {
-            "ZEC": 0.457,
-            "xyz:SOXS": 0.229,
-            "HYPE": 0.112,
-            "SKY": 0.0755,
-            "xyz:NBIS": 0.0635,
-            "ETH": 0.041,
-            "WLD": 0.022
-          },
-          "top_5_by_volume": [
-            "ZEC",
-            "xyz:SOXS",
-            "ETH",
-            "HYPE",
-            "xyz:NBIS"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.114,
-            0.1075,
-            0.0685,
-            0.031,
-            0.0,
-            0.023,
-            0.0455,
-            0.065,
-            0.0975,
-            0.0235,
-            0.0,
-            0.0,
-            0.0,
-            0.0085,
-            0.028,
-            0.091,
-            0.0,
-            0.0125,
-            0.063,
-            0.0,
-            0.017,
-            0.048,
-            0.1005,
-            0.056
-          ],
-          "most_active_hours_utc": [
-            0,
-            1,
-            2,
-            7,
-            8,
-            15,
-            22
-          ]
-        },
-        "leverage_profile": {
-          "overall": {}
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 0.9755,
-            "limit": 0.0245
-          },
-          "win_rate": 0.8182
-        },
-        "hold_duration": {
-          "overall_minutes": {
-            "mean": 327.6,
-            "median": 153.8,
-            "p25": 79.6,
-            "p75": 476.9
-          },
-          "distribution_buckets": {
-            "under_1h": 0.0909,
-            "1h_to_4h": 0.4545,
-            "4h_to_24h": 0.4545,
-            "1d_to_7d": 0.0,
-            "over_7d": 0.0
-          }
-        }
-      }
-    },
-    {
-      "wallet": "0x886560066a92ef3091b7394be5b1f6a309c0255f",
-      "score": 0.4678,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.6163,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:50:04.313684+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "xyz:AAPL",
-            "xyz:AMZN",
-            "xyz:ANT",
-            "xyz:BRENTOIL",
-            "xyz:CL",
-            "xyz:CRCL",
-            "xyz:DRAM",
-            "xyz:GOOGL",
-            "xyz:META",
-            "xyz:MSFT",
-            "xyz:MU",
-            "xyz:NVDA",
-            "xyz:SILVER",
-            "xyz:SKHX",
-            "xyz:SKHY",
-            "xyz:SMSN",
-            "xyz:SPCX",
-            "xyz:TSLA",
-            "xyz:XYZ100"
-          ],
-          "coin_frequency": {
-            "xyz:SKHX": 0.1345,
-            "xyz:NVDA": 0.1285,
-            "xyz:ANT": 0.1165,
-            "xyz:MSFT": 0.11,
-            "xyz:XYZ100": 0.068,
-            "xyz:SKHY": 0.064,
-            "xyz:AAPL": 0.0635,
-            "xyz:SILVER": 0.0495,
-            "xyz:SMSN": 0.044,
-            "xyz:BRENTOIL": 0.042,
-            "xyz:MU": 0.0415,
-            "xyz:TSLA": 0.0345,
-            "xyz:DRAM": 0.028,
-            "xyz:GOOGL": 0.026,
-            "xyz:SPCX": 0.016,
-            "xyz:AMZN": 0.0155,
-            "xyz:META": 0.0125,
-            "xyz:CL": 0.003,
-            "xyz:CRCL": 0.0025
-          },
-          "top_5_by_volume": [
-            "xyz:NVDA",
-            "xyz:SKHX",
-            "xyz:SKHY",
-            "xyz:MSFT",
-            "xyz:ANT"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.1125,
-            0.0675,
-            0.1375,
-            0.071,
-            0.039,
-            0.047,
-            0.069,
-            0.0655,
-            0.053,
-            0.0855,
-            0.0275,
-            0.0305,
-            0.024,
-            0.0685,
-            0.072,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.03
-          ],
-          "most_active_hours_utc": [
-            0,
-            2,
-            3,
             6,
             9,
-            13,
-            14
+            10,
+            14,
+            15
           ]
         },
         "leverage_profile": {
-          "overall": {}
+          "overall": {
+            "mean": 1.0,
+            "median": 1.0,
+            "max": 1.0
+          }
         },
         "entry_exit_style": {
           "order_type_ratio": {
-            "market": 1.0,
-            "limit": 0.0
+            "market": 0.439,
+            "limit": 0.561
           },
-          "win_rate": 0.8333
+          "win_rate": 0.6531
         },
         "hold_duration": {
           "overall_minutes": {
-            "mean": 178.7,
-            "median": 177.4,
-            "p25": 130.1,
-            "p75": 216.5
+            "mean": 87.2,
+            "median": 53.1,
+            "p25": 11.4,
+            "p75": 105.8
           },
           "distribution_buckets": {
-            "under_1h": 0.1667,
-            "1h_to_4h": 0.6667,
-            "4h_to_24h": 0.1667,
+            "under_1h": 0.5306,
+            "1h_to_4h": 0.3061,
+            "4h_to_24h": 0.1633,
             "1d_to_7d": 0.0,
             "over_7d": 0.0
           }
@@ -1576,501 +2386,370 @@
       }
     },
     {
-      "wallet": "0x51a04fc0b977d4d453c60f70d43119a3023a3543",
-      "score": 0.4676,
+      "wallet": "0x010461c14e146ac35fe42271bdc1134ee31c703a",
+      "score": 0.3887,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.6158,
+        "timing_profile": 0.4258,
         "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
+        "entry_exit_style": 0.9749,
         "hold_duration": 0.0
       },
       "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:50:10.621993+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "BTC",
-            "ETH",
-            "XMR",
-            "xyz:AAPL",
-            "xyz:AMZN",
-            "xyz:ANT",
-            "xyz:GOOGL",
-            "xyz:MSFT",
-            "xyz:MU"
-          ],
-          "coin_frequency": {
-            "XMR": 0.7655,
-            "ETH": 0.17,
-            "BTC": 0.039,
-            "xyz:MSFT": 0.0125,
-            "xyz:GOOGL": 0.006,
-            "xyz:AMZN": 0.0025,
-            "xyz:MU": 0.002,
-            "xyz:AAPL": 0.002,
-            "xyz:ANT": 0.0005
-          },
-          "top_5_by_volume": [
-            "XMR",
-            "ETH",
-            "BTC",
-            "xyz:GOOGL",
-            "xyz:MSFT"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.0445,
-            0.099,
-            0.536,
-            0.0,
-            0.0,
-            0.1265,
-            0.0295,
-            0.0045,
-            0.0015,
-            0.0005,
-            0.0145,
-            0.012,
-            0.0165,
-            0.011,
-            0.017,
-            0.0,
-            0.0265,
-            0.0,
-            0.003,
-            0.0,
-            0.0155,
-            0.0,
-            0.0025,
-            0.0395
-          ],
-          "most_active_hours_utc": [
-            0,
-            1,
-            2,
-            5,
-            6,
-            16,
-            23
-          ]
-        },
-        "leverage_profile": {
-          "overall": {
-            "mean": 13.75,
-            "median": 15.0,
-            "max": 20.0
-          }
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 1.0,
-            "limit": 0.0
-          },
-          "win_rate": 0
-        },
-        "hold_duration": {
-          "overall_minutes": {},
-          "distribution_buckets": {}
-        }
-      }
-    },
-    {
-      "wallet": "0xc4f11b15b48f8ef5cde1e44a926eb14a22d4cc0b",
-      "score": 0.4667,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.6158,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9961,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:49:13.777488+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "@142",
-            "@156",
-            "BTC",
-            "ETH",
-            "HYPE",
-            "SOL",
-            "ZEC",
-            "xyz:ANT",
-            "xyz:DRAM",
-            "xyz:GOLD",
-            "xyz:NBIS",
-            "xyz:NVDA",
-            "xyz:SKHX",
-            "xyz:SOXL",
-            "xyz:SP500",
-            "xyz:XYZ100"
-          ],
-          "coin_frequency": {
-            "xyz:XYZ100": 0.244,
-            "xyz:NVDA": 0.146,
-            "BTC": 0.1165,
-            "xyz:SP500": 0.114,
-            "xyz:DRAM": 0.077,
-            "xyz:SOXL": 0.0685,
-            "HYPE": 0.062,
-            "ZEC": 0.046,
-            "xyz:NBIS": 0.036,
-            "SOL": 0.028,
-            "xyz:GOLD": 0.0235,
-            "xyz:SKHX": 0.0165,
-            "xyz:ANT": 0.014,
-            "ETH": 0.0065,
-            "@156": 0.001,
-            "@142": 0.0005
-          },
-          "top_5_by_volume": [
-            "xyz:XYZ100",
-            "xyz:SP500",
-            "BTC",
-            "xyz:NVDA",
-            "xyz:DRAM"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.012,
-            0.144,
-            0.1855,
-            0.0085,
-            0.0415,
-            0.0405,
-            0.0705,
-            0.0,
-            0.0,
-            0.0325,
-            0.0,
-            0.0,
-            0.0,
-            0.0245,
-            0.039,
-            0.0245,
-            0.013,
-            0.049,
-            0.072,
-            0.0785,
-            0.0685,
-            0.0585,
-            0.0,
-            0.0375
-          ],
-          "most_active_hours_utc": [
-            1,
-            2,
-            6,
-            18,
-            19,
-            20,
-            21
-          ]
-        },
-        "leverage_profile": {
-          "overall": {}
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 0.9185,
-            "limit": 0.0815
-          },
-          "win_rate": 0.5152
-        },
-        "hold_duration": {
-          "overall_minutes": {
-            "mean": 375.3,
-            "median": 150.2,
-            "p25": 64.6,
-            "p75": 237.7
-          },
-          "distribution_buckets": {
-            "under_1h": 0.2424,
-            "1h_to_4h": 0.5152,
-            "4h_to_24h": 0.1818,
-            "1d_to_7d": 0.0606,
-            "over_7d": 0.0
-          }
-        }
-      }
-    },
-    {
-      "wallet": "0x80fb5880f38185661962e475ac1557817dc9faea",
-      "score": 0.465,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.6091,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 1810,
-      "scanned_at": "2026-11-29T23:47:11.383567+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "@107",
-            "@156",
-            "BCH",
-            "CHIP",
-            "HYPE",
-            "XPL",
-            "xyz:GOOGL",
-            "xyz:META",
-            "xyz:NVDA",
-            "xyz:SPCX"
-          ],
-          "coin_frequency": {
-            "xyz:GOOGL": 0.311,
-            "xyz:META": 0.2696,
-            "CHIP": 0.1155,
-            "HYPE": 0.1033,
-            "BCH": 0.0685,
-            "XPL": 0.0448,
-            "xyz:NVDA": 0.0403,
-            "xyz:SPCX": 0.0249,
-            "@156": 0.0116,
-            "@107": 0.0105
-          },
-          "top_5_by_volume": [
-            "xyz:GOOGL",
-            "xyz:META",
-            "HYPE",
-            "xyz:NVDA",
-            "xyz:SPCX"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.1392,
-            0.2144,
-            0.0166,
-            0.0331,
-            0.0309,
-            0.0099,
-            0.116,
-            0.0,
-            0.0,
-            0.0094,
-            0.0,
-            0.0061,
-            0.0199,
-            0.0033,
-            0.0243,
-            0.0547,
-            0.1337,
-            0.0481,
-            0.0359,
-            0.0238,
-            0.0204,
-            0.0199,
-            0.0,
-            0.0403
-          ],
-          "most_active_hours_utc": [
-            0,
-            1,
-            6,
-            15,
-            16,
-            17,
-            23
-          ]
-        },
-        "leverage_profile": {
-          "overall": {
-            "mean": 7.0,
-            "median": 7.0,
-            "max": 10.0
-          }
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 1.0,
-            "limit": 0.0
-          },
-          "win_rate": 0.3125
-        },
-        "hold_duration": {
-          "overall_minutes": {
-            "mean": 720.9,
-            "median": 418.2,
-            "p25": 122.8,
-            "p75": 1065.3
-          },
-          "distribution_buckets": {
-            "under_1h": 0.1875,
-            "1h_to_4h": 0.1875,
-            "4h_to_24h": 0.4375,
-            "1d_to_7d": 0.1875,
-            "over_7d": 0.0
-          }
-        }
-      }
-    },
-    {
-      "wallet": "0x47472cd62c99b8b5ce7e84e733515133e9aec0bd",
-      "score": 0.4634,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.61,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9913,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:43:16.895201+00:00",
+      "scanned_at": "2026-11-30T05:48:26.778418+00:00",
       "fingerprint": {
         "asset_preferences": {
           "coins_traded": [
             "0G",
             "2Z",
-            "@107",
-            "@156",
-            "@188",
-            "@496",
             "AAVE",
+            "ACE",
             "ADA",
             "AERO",
+            "AIXBT",
+            "ALGO",
+            "ALT",
+            "ANIME",
+            "APE",
+            "APEX",
+            "APT",
+            "AR",
             "ARB",
             "ASTER",
+            "ATOM",
             "AVAX",
+            "AVNT",
+            "AXS",
+            "AZTEC",
+            "BABY",
+            "BANANA",
+            "BCH",
+            "BERA",
+            "BIGTIME",
+            "BIO",
+            "BLUR",
             "BNB",
+            "BOME",
+            "BRETT",
+            "BSV",
             "BTC",
+            "CAKE",
+            "CASHCAT",
             "CC",
-            "CRV",
+            "CFX",
+            "CHIP",
+            "COMP",
+            "DASH",
             "DOGE",
+            "DOT",
+            "DYDX",
+            "DYM",
+            "EIGEN",
             "ENA",
+            "ENS",
+            "ETC",
             "ETH",
             "ETHFI",
             "FARTCOIN",
+            "FET",
+            "FIL",
+            "FOGO",
+            "GALA",
+            "GAS",
+            "GMT",
+            "GMX",
+            "GOAT",
+            "GRAM",
+            "GRASS",
+            "HBAR",
+            "HEMI",
+            "HMSTR",
             "HYPE",
+            "HYPER",
+            "ICP",
+            "IMX",
+            "INIT",
+            "INJ",
+            "IO",
+            "IOTA",
+            "JTO",
+            "JUP",
+            "KAITO",
+            "KAS",
+            "LAYER",
+            "LDO",
+            "LINEA",
             "LINK",
-            "LIT",
             "LTC",
+            "MANTA",
+            "ME",
+            "MEGA",
+            "MELANIA",
+            "MERL",
+            "MET",
+            "MINA",
+            "MNT",
             "MON",
+            "MOODENG",
             "MORPHO",
+            "MOVE",
             "NEAR",
+            "NEO",
+            "NIL",
+            "NOT",
+            "NXPC",
+            "ONDO",
+            "OP",
+            "ORDI",
             "PAXG",
-            "PUMP",
+            "PENDLE",
+            "PENGU",
+            "PEOPLE",
+            "PNUT",
+            "POL",
+            "POLYX",
+            "PONS",
+            "POPCAT",
+            "PROVE",
+            "PYTH",
+            "RENDER",
+            "RESOLV",
+            "REZ",
+            "RSR",
+            "RUNE",
+            "S",
+            "SAND",
+            "SEI",
+            "SKR",
             "SKY",
+            "SNX",
             "SOL",
+            "SPX",
+            "STABLE",
+            "STBL",
+            "STRK",
+            "STX",
             "SUI",
+            "SUPER",
+            "SUSHI",
+            "SYRUP",
+            "TAO",
+            "TIA",
+            "TRB",
+            "TRUMP",
             "TRX",
+            "TURBO",
+            "UMA",
             "UNI",
+            "USELESS",
+            "USUAL",
+            "VIRTUAL",
+            "W",
+            "WCT",
+            "WIF",
             "WLD",
             "WLFI",
             "XLM",
             "XMR",
+            "XPL",
             "XRP",
+            "YGG",
+            "ZEC",
+            "ZEN",
+            "ZETA",
+            "ZK",
+            "ZORA",
             "ZRO",
-            "io:ANTH",
-            "io:OAI",
-            "io:PRL",
+            "kBONK",
+            "kFLOKI",
+            "kLUNC",
+            "kNEIRO",
             "kPEPE",
-            "xyz:BOT",
-            "xyz:COIN",
-            "xyz:CXMT",
-            "xyz:DRAM",
-            "xyz:EWY",
-            "xyz:INTC",
-            "xyz:LITE",
-            "xyz:META",
-            "xyz:MRNA",
-            "xyz:MRVL",
-            "xyz:MSTR",
-            "xyz:MU",
-            "xyz:NATGAS",
-            "xyz:NVDA",
-            "xyz:PLTR",
-            "xyz:SKHX",
-            "xyz:SKHY",
-            "xyz:SMSN"
+            "kSHIB"
           ],
           "coin_frequency": {
-            "ZRO": 0.251,
-            "io:PRL": 0.134,
-            "io:ANTH": 0.0765,
-            "io:OAI": 0.065,
-            "@496": 0.05,
-            "SKY": 0.049,
-            "xyz:SKHY": 0.0365,
-            "xyz:MRNA": 0.0255,
-            "ENA": 0.024,
-            "ARB": 0.0235,
-            "ETH": 0.023,
-            "XLM": 0.0215,
-            "xyz:MRVL": 0.02,
-            "CC": 0.0195,
-            "xyz:PLTR": 0.019,
-            "MON": 0.017,
-            "HYPE": 0.0135,
-            "xyz:LITE": 0.012,
-            "xyz:META": 0.0115,
-            "XMR": 0.0105,
-            "xyz:CXMT": 0.01,
-            "WLFI": 0.007,
-            "BTC": 0.0065,
-            "xyz:SKHX": 0.005,
-            "xyz:DRAM": 0.005,
-            "PUMP": 0.005,
-            "TRX": 0.0045,
-            "SUI": 0.004,
-            "LIT": 0.004,
-            "xyz:BOT": 0.004,
+            "kLUNC": 0.022,
+            "CASHCAT": 0.021,
+            "SKY": 0.0205,
+            "WLFI": 0.018,
+            "XMR": 0.0175,
+            "RESOLV": 0.0155,
+            "IOTA": 0.0145,
+            "ZK": 0.0135,
+            "GMX": 0.0135,
+            "HEMI": 0.0125,
+            "USELESS": 0.0125,
+            "GRAM": 0.012,
+            "APE": 0.012,
+            "GMT": 0.012,
+            "ZETA": 0.0115,
+            "S": 0.011,
+            "ACE": 0.0105,
+            "IO": 0.0105,
+            "ASTER": 0.01,
+            "YGG": 0.01,
+            "EIGEN": 0.01,
+            "INJ": 0.01,
+            "MON": 0.01,
+            "GALA": 0.0095,
+            "PYTH": 0.0095,
+            "ZEN": 0.0095,
+            "SNX": 0.0095,
+            "ENS": 0.0095,
+            "UMA": 0.0095,
+            "USUAL": 0.009,
+            "MERL": 0.009,
+            "BIO": 0.009,
+            "JTO": 0.009,
+            "kBONK": 0.009,
+            "FOGO": 0.009,
+            "REZ": 0.0085,
+            "ORDI": 0.0085,
+            "BSV": 0.0085,
+            "PEOPLE": 0.0085,
+            "ALT": 0.008,
+            "POL": 0.008,
+            "BNB": 0.008,
+            "BERA": 0.008,
+            "GAS": 0.008,
+            "SPX": 0.008,
+            "STX": 0.008,
+            "MINA": 0.0075,
+            "NIL": 0.0075,
+            "NXPC": 0.0075,
+            "SAND": 0.0075,
+            "ZORA": 0.0075,
+            "RENDER": 0.0075,
+            "COMP": 0.0075,
+            "MOODENG": 0.0075,
+            "HYPER": 0.007,
+            "CC": 0.007,
+            "DOT": 0.007,
+            "SKR": 0.007,
+            "BABY": 0.007,
+            "AVAX": 0.007,
+            "kNEIRO": 0.007,
+            "LAYER": 0.007,
+            "RSR": 0.007,
+            "KAITO": 0.007,
+            "XLM": 0.007,
+            "LDO": 0.0065,
+            "MNT": 0.0065,
+            "MELANIA": 0.0065,
+            "WCT": 0.0065,
+            "OP": 0.0065,
+            "RUNE": 0.0065,
+            "LINK": 0.0065,
+            "HYPE": 0.006,
+            "CAKE": 0.006,
+            "SUPER": 0.006,
+            "AIXBT": 0.006,
+            "UNI": 0.006,
+            "NEO": 0.006,
+            "ETC": 0.006,
+            "ZEC": 0.006,
+            "PROVE": 0.006,
+            "ALGO": 0.006,
+            "LINEA": 0.006,
+            "kFLOKI": 0.0055,
+            "ME": 0.0055,
+            "AR": 0.0055,
+            "SUSHI": 0.0055,
+            "TRB": 0.005,
+            "MOVE": 0.005,
+            "APEX": 0.005,
+            "DYM": 0.005,
+            "LTC": 0.005,
+            "DYDX": 0.005,
+            "FIL": 0.005,
+            "MANTA": 0.005,
+            "ATOM": 0.005,
+            "VIRTUAL": 0.005,
+            "BIGTIME": 0.005,
+            "BRETT": 0.0045,
+            "MORPHO": 0.0045,
+            "PNUT": 0.0045,
+            "GOAT": 0.0045,
+            "SUI": 0.0045,
+            "BCH": 0.004,
+            "DASH": 0.004,
+            "POLYX": 0.004,
+            "STABLE": 0.004,
+            "SEI": 0.004,
+            "DOGE": 0.0035,
+            "AXS": 0.0035,
+            "ETHFI": 0.0035,
+            "PENDLE": 0.0035,
+            "PENGU": 0.0035,
             "FARTCOIN": 0.0035,
-            "xyz:MSTR": 0.003,
-            "NEAR": 0.0025,
-            "XRP": 0.0025,
-            "@107": 0.0025,
-            "xyz:COIN": 0.0025,
-            "LINK": 0.002,
-            "DOGE": 0.002,
-            "AERO": 0.0015,
-            "UNI": 0.0015,
-            "AVAX": 0.0015,
-            "CRV": 0.0015,
-            "0G": 0.0015,
-            "ETHFI": 0.001,
-            "xyz:NATGAS": 0.001,
-            "xyz:MU": 0.001,
-            "ASTER": 0.001,
-            "kPEPE": 0.001,
-            "LTC": 0.001,
-            "BNB": 0.001,
+            "0G": 0.0035,
+            "HBAR": 0.0035,
+            "ARB": 0.0035,
+            "ANIME": 0.0035,
+            "MEGA": 0.0035,
+            "ADA": 0.0035,
+            "MET": 0.003,
+            "CHIP": 0.003,
+            "INIT": 0.003,
+            "KAS": 0.003,
+            "ZRO": 0.003,
+            "AVNT": 0.003,
+            "AERO": 0.0025,
+            "CFX": 0.0025,
+            "TRX": 0.0025,
+            "TAO": 0.0025,
+            "GRASS": 0.0025,
+            "AZTEC": 0.0025,
+            "FET": 0.0025,
+            "W": 0.0025,
+            "WIF": 0.0025,
+            "XPL": 0.002,
+            "POPCAT": 0.002,
+            "SYRUP": 0.002,
+            "TRUMP": 0.002,
+            "2Z": 0.002,
+            "BLUR": 0.0015,
+            "STBL": 0.0015,
+            "STRK": 0.0015,
+            "ETH": 0.0015,
+            "TURBO": 0.0015,
+            "AAVE": 0.0015,
+            "JUP": 0.0015,
+            "ONDO": 0.0015,
+            "ICP": 0.0015,
+            "PAXG": 0.0015,
+            "IMX": 0.001,
+            "TIA": 0.001,
+            "BOME": 0.001,
+            "kSHIB": 0.001,
+            "ENA": 0.001,
+            "BTC": 0.001,
             "SOL": 0.001,
-            "PAXG": 0.001,
-            "2Z": 0.0005,
-            "xyz:NVDA": 0.0005,
-            "xyz:INTC": 0.0005,
-            "ADA": 0.0005,
+            "NEAR": 0.001,
+            "kPEPE": 0.001,
+            "BANANA": 0.001,
+            "APT": 0.0005,
+            "HMSTR": 0.0005,
             "WLD": 0.0005,
-            "AAVE": 0.0005,
-            "xyz:SMSN": 0.0005,
-            "xyz:EWY": 0.0005,
-            "@156": 0.0005,
-            "@188": 0.0005,
-            "MORPHO": 0.0005
+            "XRP": 0.0005,
+            "NOT": 0.0005,
+            "PONS": 0.0005
           },
           "top_5_by_volume": [
-            "BTC",
-            "ETH",
-            "HYPE",
-            "xyz:SKHY",
-            "ZRO"
+            "SKY",
+            "CASHCAT",
+            "XMR",
+            "WLFI",
+            "kLUNC"
           ]
         },
         "timing_profile": {
           "hourly_distribution": [
             0.0,
-            0.267,
-            0.4085,
-            0.218,
-            0.1065,
+            0.0,
+            0.0,
+            0.9645,
+            0.0355,
             0.0,
             0.0,
             0.0,
@@ -2103,242 +2782,24 @@
         },
         "leverage_profile": {
           "overall": {
-            "mean": 7.58,
-            "median": 5.0,
-            "max": 40.0
+            "mean": 20.0,
+            "median": 20.0,
+            "max": 20.0
           }
         },
         "entry_exit_style": {
           "order_type_ratio": {
-            "market": 0.883,
-            "limit": 0.117
+            "market": 0.814,
+            "limit": 0.186
           },
-          "win_rate": 0.5278
+          "win_rate": 0.3316
         },
         "hold_duration": {
           "overall_minutes": {
-            "mean": 28.2,
-            "median": 20.3,
-            "p25": 6.9,
-            "p75": 45.1
-          },
-          "distribution_buckets": {
-            "under_1h": 0.9167,
-            "1h_to_4h": 0.0833,
-            "4h_to_24h": 0.0,
-            "1d_to_7d": 0.0,
-            "over_7d": 0.0
-          }
-        }
-      }
-    },
-    {
-      "wallet": "0xe6781c6a6eda7821a2c17832e2e5edd8fa25c7ea",
-      "score": 0.4482,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.5654,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:42:06.952031+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "xyz:AMAT",
-            "xyz:AMD",
-            "xyz:ARM",
-            "xyz:ASML",
-            "xyz:AVGO",
-            "xyz:CBRS",
-            "xyz:CXMT",
-            "xyz:DRAM",
-            "xyz:INTC",
-            "xyz:KIOXIA",
-            "xyz:MRVL",
-            "xyz:MU",
-            "xyz:NVDA",
-            "xyz:QCOM",
-            "xyz:SKHX",
-            "xyz:SKHY",
-            "xyz:SMSN",
-            "xyz:SNDK",
-            "xyz:SOXL",
-            "xyz:TSM",
-            "xyz:WDC"
-          ],
-          "coin_frequency": {
-            "xyz:DRAM": 0.2775,
-            "xyz:WDC": 0.129,
-            "xyz:SMSN": 0.122,
-            "xyz:MU": 0.0855,
-            "xyz:KIOXIA": 0.08,
-            "xyz:SKHX": 0.0685,
-            "xyz:SNDK": 0.0655,
-            "xyz:CXMT": 0.063,
-            "xyz:SOXL": 0.025,
-            "xyz:AVGO": 0.0195,
-            "xyz:AMD": 0.015,
-            "xyz:INTC": 0.0105,
-            "xyz:AMAT": 0.0105,
-            "xyz:QCOM": 0.0085,
-            "xyz:NVDA": 0.004,
-            "xyz:TSM": 0.004,
-            "xyz:CBRS": 0.004,
-            "xyz:MRVL": 0.003,
-            "xyz:ARM": 0.002,
-            "xyz:ASML": 0.0015,
-            "xyz:SKHY": 0.0015
-          },
-          "top_5_by_volume": [
-            "xyz:DRAM",
-            "xyz:SMSN",
-            "xyz:MU",
-            "xyz:SKHX",
-            "xyz:WDC"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.8495,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.1505
-          ],
-          "most_active_hours_utc": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            23
-          ]
-        },
-        "leverage_profile": {
-          "overall": {}
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 1.0,
-            "limit": 0.0
-          },
-          "win_rate": 0
-        },
-        "hold_duration": {
-          "overall_minutes": {},
-          "distribution_buckets": {}
-        }
-      }
-    },
-    {
-      "wallet": "0xc5682e404f3d68ea4b461f0a22dfe8d7155de86a",
-      "score": 0.4459,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.5729,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9776,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:45:22.441429+00:00",
-      "fingerprint": {
-        "asset_preferences": {
-          "coins_traded": [
-            "xyz:BRENTOIL",
-            "xyz:COPPER",
-            "xyz:NATGAS",
-            "xyz:SKHX"
-          ],
-          "coin_frequency": {
-            "xyz:SKHX": 0.7215,
-            "xyz:BRENTOIL": 0.1455,
-            "xyz:COPPER": 0.109,
-            "xyz:NATGAS": 0.024
-          },
-          "top_5_by_volume": [
-            "xyz:SKHX",
-            "xyz:BRENTOIL",
-            "xyz:COPPER",
-            "xyz:NATGAS"
-          ]
-        },
-        "timing_profile": {
-          "hourly_distribution": [
-            0.3765,
-            0.0575,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.2485,
-            0.053,
-            0.037,
-            0.0,
-            0.0145,
-            0.0295,
-            0.0455,
-            0.017,
-            0.0,
-            0.121
-          ],
-          "most_active_hours_utc": [
-            0,
-            1,
-            14,
-            15,
-            16,
-            20,
-            23
-          ]
-        },
-        "leverage_profile": {
-          "overall": {}
-        },
-        "entry_exit_style": {
-          "order_type_ratio": {
-            "market": 0.823,
-            "limit": 0.177
-          },
-          "win_rate": 0.6
-        },
-        "hold_duration": {
-          "overall_minutes": {
-            "mean": 13.9,
-            "median": 6.1,
-            "p25": 0.8,
-            "p75": 13.4
+            "mean": 3.2,
+            "median": 1.4,
+            "p25": 0.4,
+            "p75": 3.9
           },
           "distribution_buckets": {
             "under_1h": 1.0,
@@ -2351,576 +2812,238 @@
       }
     },
     {
-      "wallet": "0xe86351e0f69bd808def36e7bb2f9107443838bb8",
-      "score": 0.4453,
+      "wallet": "0x6d91e49b8dc6eb2ba01f85f80626ef0878d3a39b",
+      "score": 0.388,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.5884,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9489,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:40:18.457833+00:00"
-    },
-    {
-      "wallet": "0xbcd42d979baf16f8605ca074d07f3ee11a656bbc",
-      "score": 0.4449,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.5567,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 920,
-      "scanned_at": "2026-11-29T23:47:17.926992+00:00"
-    },
-    {
-      "wallet": "0xf12474d3dc642f9712d94643477affebeebcd738",
-      "score": 0.4438,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.5546,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9986,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:42:03.605184+00:00"
-    },
-    {
-      "wallet": "0xae78adaba70f18c15418001263504af373884520",
-      "score": 0.4406,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.5662,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9657,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:42:23.793213+00:00"
-    },
-    {
-      "wallet": "0xe4d1fa7e6141f9131345117bdb8b5701bca67662",
-      "score": 0.44,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.544,
+        "timing_profile": 0.4089,
         "leverage_profile": 0.0,
         "entry_exit_style": 1.0,
         "hold_duration": 0.0
       },
       "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:40:26.869368+00:00"
+      "scanned_at": "2026-11-30T05:52:21.329097+00:00"
     },
     {
-      "wallet": "0xf9faba57a81d1575d3e506dd3eafe7db6f2a3275",
-      "score": 0.4331,
+      "wallet": "0x0b8aa35c28b7c6ab18f11dc168f437a8a69fd4f8",
+      "score": 0.3847,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.5381,
+        "timing_profile": 0.4421,
         "leverage_profile": 0.0,
-        "entry_exit_style": 0.9801,
+        "entry_exit_style": 0.9302,
         "hold_duration": 0.0
       },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:50:08.902277+00:00"
+      "fills_count": 1986,
+      "scanned_at": "2026-11-30T05:44:26.941856+00:00"
     },
     {
-      "wallet": "0x91fd6db0942ae997db40f0b42049714adb359841",
-      "score": 0.4323,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.5389,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.975,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:49:09.224362+00:00"
-    },
-    {
-      "wallet": "0x41d3becb24ca37fc4f620b2738eb74a6e56c89f0",
-      "score": 0.4321,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.5234,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:43:12.447925+00:00"
-    },
-    {
-      "wallet": "0x3da36da44a0e67e7f0273333ec870248aa38740f",
-      "score": 0.4312,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.521,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 556,
-      "scanned_at": "2026-11-29T23:47:42.555555+00:00"
-    },
-    {
-      "wallet": "0x6f708f7e2c1c24a1bcc56bc0b8c5be77bf732313",
-      "score": 0.4283,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.5136,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 1131,
-      "scanned_at": "2026-11-29T23:50:01.397797+00:00"
-    },
-    {
-      "wallet": "0xf58acdc969b08639ef752d4e3056d046bb869e8b",
-      "score": 0.4248,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.5051,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.999,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:47:20.472684+00:00"
-    },
-    {
-      "wallet": "0xbd697846b0911baeba002a56bdc16f1f332d45fb",
-      "score": 0.4246,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.5234,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9676,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:41:07.192093+00:00"
-    },
-    {
-      "wallet": "0xa385e751f4ab27c36672c85d7059d83f430f77d8",
-      "score": 0.4238,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.5615,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9006,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:44:15.598210+00:00"
-    },
-    {
-      "wallet": "0x923cdf1c5bc99959c054e527efcf1963218cb4ed",
-      "score": 0.4204,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.7061,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.6447,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:48:19.215572+00:00"
-    },
-    {
-      "wallet": "0xddbb9cfbdffb956bb8b1ffd6e99dc0cf598767c7",
-      "score": 0.4186,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.4884,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 725,
-      "scanned_at": "2026-11-29T23:49:01.068825+00:00"
-    },
-    {
-      "wallet": "0x734531e87f8c1643321355f7143fcc6169c4b404",
-      "score": 0.4169,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.4847,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9988,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:48:06.220178+00:00"
-    },
-    {
-      "wallet": "0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d",
-      "score": 0.4149,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.4788,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:37:38.049190+00:00"
-    },
-    {
-      "wallet": "0x7eb9026d0183942458bd4660371c3cc0a2df3beb",
-      "score": 0.4139,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.4762,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 68,
-      "scanned_at": "2026-11-29T23:44:25.081986+00:00"
-    },
-    {
-      "wallet": "0x0502833c6c4805bdb8bffc01e66914b6ecaa3a51",
-      "score": 0.4115,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.47,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 519,
-      "scanned_at": "2026-11-29T23:49:16.216675+00:00"
-    },
-    {
-      "wallet": "0xbc76170c8a15b34941ba9e00567d7e0f11ba417c",
-      "score": 0.4055,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.4543,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:38:15.374040+00:00"
-    },
-    {
-      "wallet": "0x06bc596fb16734f7abc3a5996b580be932c2fb72",
-      "score": 0.4048,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.4525,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 176,
-      "scanned_at": "2026-11-29T23:45:19.148596+00:00"
-    },
-    {
-      "wallet": "0xb4a3349619ff3da514b42bd7a124947aaf2b9210",
-      "score": 0.4019,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.451,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9897,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:46:16.010646+00:00"
-    },
-    {
-      "wallet": "0x39b4b3be8d6be0743a7fabd0c2961014d4955c34",
-      "score": 0.401,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.4489,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9895,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:40:16.130606+00:00"
-    },
-    {
-      "wallet": "0x6ab645ffb20c5ab0d57c2fd218d4c3bd22273cc9",
-      "score": 0.4005,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.4414,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 196,
-      "scanned_at": "2026-11-29T23:49:10.233454+00:00"
-    },
-    {
-      "wallet": "0xdcb45a8992c3cea077c3d631ee92572f64778858",
-      "score": 0.4002,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.4406,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:38:23.538944+00:00"
-    },
-    {
-      "wallet": "0x87f36777f22548787af3a2ad3605e3d48288b928",
-      "score": 0.3998,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.4522,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.979,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:42:37.078008+00:00"
-    },
-    {
-      "wallet": "0x6be7cd561eb0132746638a81d4f9b0ab937e6e6b",
-      "score": 0.3987,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.4367,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 1638,
-      "scanned_at": "2026-11-29T23:49:07.952017+00:00"
-    },
-    {
-      "wallet": "0x9d0d39ec8c95e5dea842952e33a4486a44d4f8a1",
-      "score": 0.3899,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.4137,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 543,
-      "scanned_at": "2026-11-29T23:49:18.159208+00:00"
-    },
-    {
-      "wallet": "0xe1bc87cc69e56aa1e2290ab6744eaabe940f2390",
+      "wallet": "0x245f1acbb1545b08df695c1d64da8c75b890404c",
       "score": 0.382,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.3945,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9979,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:45:13.920475+00:00"
-    },
-    {
-      "wallet": "0xeb603a9c1b29f14ad3bc11beee6af422de1c719e",
-      "score": 0.3768,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.3798,
+        "timing_profile": 0.3932,
         "leverage_profile": 0.0,
         "entry_exit_style": 1.0,
         "hold_duration": 0.0
       },
       "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:48:10.370676+00:00"
+      "scanned_at": "2026-11-30T05:53:39.247453+00:00"
     },
     {
-      "wallet": "0xfc6f28dda3403d220027140c0080612e97dd0c8e",
-      "score": 0.3695,
+      "wallet": "0x4cae5bed586f6e73ae54ebd40a4ac4ed2c477c34",
+      "score": 0.3796,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.3634,
+        "timing_profile": 0.3874,
         "leverage_profile": 0.0,
-        "entry_exit_style": 0.9956,
-        "hold_duration": 0.0
-      },
-      "fills_count": 1313,
-      "scanned_at": "2026-11-29T23:48:17.504632+00:00"
-    },
-    {
-      "wallet": "0xca230e816bdb34a46960c2f978a30a563d1ae9e0",
-      "score": 0.3683,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.5072,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.7508,
+        "entry_exit_style": 0.9994,
         "hold_duration": 0.0
       },
       "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:45:00.167430+00:00"
+      "scanned_at": "2026-11-30T05:55:11.048273+00:00"
     },
     {
-      "wallet": "0x984ec0b4cae92d1e7377c1bea6fe269c254314c2",
-      "score": 0.3612,
+      "wallet": "0x297cae2d9ee3dd444bcdf881fe1e76653e3b6667",
+      "score": 0.3775,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.3418,
+        "timing_profile": 0.3814,
         "leverage_profile": 0.0,
-        "entry_exit_style": 0.9956,
+        "entry_exit_style": 1.0,
         "hold_duration": 0.0
       },
-      "fills_count": 799,
-      "scanned_at": "2026-11-29T23:39:07.140911+00:00"
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:48:20.993135+00:00"
     },
     {
-      "wallet": "0x583bc1459ad20ff59aef8ee40fac9c6246c7803f",
-      "score": 0.3607,
+      "wallet": "0x0252f92ee3f4430ac419fc3e9ae31df718990842",
+      "score": 0.3772,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.524,
+        "timing_profile": 0.3808,
         "leverage_profile": 0.0,
-        "entry_exit_style": 0.6896,
+        "entry_exit_style": 1.0,
         "hold_duration": 0.0
       },
-      "fills_count": 1724,
-      "scanned_at": "2026-11-29T23:45:26.615799+00:00"
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:51:43.641189+00:00"
     },
     {
-      "wallet": "0xf220c9b7b4c0e5e785ebe4b40b17576ce24473e0",
-      "score": 0.3607,
+      "wallet": "0x96eb6b1b30ce315ff1acf21e4f29318a93cf1a5c",
+      "score": 0.3721,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.3383,
+        "timing_profile": 0.3675,
         "leverage_profile": 0.0,
-        "entry_exit_style": 0.999,
+        "entry_exit_style": 1.0,
         "hold_duration": 0.0
       },
-      "fills_count": 1079,
-      "scanned_at": "2026-11-29T23:49:04.378806+00:00"
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:53:35.680495+00:00"
     },
     {
-      "wallet": "0x542fbace71f9de1b0dc3b305251895f713303fb4",
+      "wallet": "0xe8065ef425d04f06bba4d09d89185f6de04a52ef",
+      "score": 0.3712,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.3652,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 1.0,
+        "hold_duration": 0.0
+      },
+      "fills_count": 1096,
+      "scanned_at": "2026-11-30T05:55:26.672209+00:00"
+    },
+    {
+      "wallet": "0x9c6a5b4662c722d2c47f43d6c9813cb080ffa4ed",
+      "score": 0.3689,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.4225,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 0.8943,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:50:06.531643+00:00"
+    },
+    {
+      "wallet": "0xff042b176367926e1ce92071957f6a0a4cdce2f9",
+      "score": 0.3665,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.3529,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 1.0,
+        "hold_duration": 0.0
+      },
+      "fills_count": 703,
+      "scanned_at": "2026-11-30T05:48:54.318619+00:00"
+    },
+    {
+      "wallet": "0x0faef09b4deaedb0b99d68131f76acbef7cb4c8c",
+      "score": 0.3653,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.3499,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 1.0,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:49:41.887406+00:00"
+    },
+    {
+      "wallet": "0x1ee7a73cb5b0b6b056d8138085b2009e6a6bedf5",
+      "score": 0.3643,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.3473,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 1.0,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:44:50.537675+00:00"
+    },
+    {
+      "wallet": "0x0871deb34bfd2052b1c10dc4f6c0912a2a47e927",
       "score": 0.3597,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.3386,
+        "timing_profile": 0.3353,
         "leverage_profile": 0.0,
-        "entry_exit_style": 0.9944,
+        "entry_exit_style": 0.9998,
         "hold_duration": 0.0
       },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:46:05.871958+00:00"
+      "fills_count": 409,
+      "scanned_at": "2026-11-30T05:55:16.515346+00:00"
     },
     {
-      "wallet": "0xbe69e095e738eb7260ad795c554aba288e1f2adc",
-      "score": 0.3574,
+      "wallet": "0x905393f6c29aa218f52dd8a4ec8933c0bf71b56e",
+      "score": 0.358,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.4168,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.8541,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:47:34.449847+00:00"
-    },
-    {
-      "wallet": "0x7b7f72a28fe109fa703eeed7984f2a8a68fedee2",
-      "score": 0.3571,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.7688,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.2663,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:37:33.475103+00:00"
-    },
-    {
-      "wallet": "0x50805e660ffc16694363e3273fe921dea3a89247",
-      "score": 0.357,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.3281,
+        "timing_profile": 0.3308,
         "leverage_profile": 0.0,
         "entry_exit_style": 1.0,
         "hold_duration": 0.0
       },
       "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:39:29.487414+00:00"
+      "scanned_at": "2026-11-30T05:56:27.363808+00:00"
     },
     {
-      "wallet": "0x396dc3e4d1051837bb559810d2b1ea7977775899",
+      "wallet": "0xe60dcdf2648394b6082452707210a23017607738",
+      "score": 0.3578,
+      "dimensions": {
+        "asset_preferences": 0.0,
+        "timing_profile": 0.3303,
+        "leverage_profile": 0.0,
+        "entry_exit_style": 1.0,
+        "hold_duration": 0.0
+      },
+      "fills_count": 2000,
+      "scanned_at": "2026-11-30T05:54:22.461077+00:00"
+    },
+    {
+      "wallet": "0xf9faba57a81d1575d3e506dd3eafe7db6f2a3275",
       "score": 0.3556,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.3407,
+        "timing_profile": 0.3413,
         "leverage_profile": 0.0,
-        "entry_exit_style": 0.9729,
+        "entry_exit_style": 0.9721,
         "hold_duration": 0.0
       },
       "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:41:25.618082+00:00"
+      "scanned_at": "2026-11-30T05:55:31.709930+00:00"
     },
     {
-      "wallet": "0x9b58213333765a0f3a417b189b417346dd5e2783",
-      "score": 0.3555,
+      "wallet": "0x9cf687eaca65e5da625d3fde534a73513b0a959f",
+      "score": 0.3549,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.3242,
+        "timing_profile": 0.3228,
         "leverage_profile": 0.0,
         "entry_exit_style": 1.0,
         "hold_duration": 0.0
       },
-      "fills_count": 927,
-      "scanned_at": "2026-11-29T23:39:37.806384+00:00"
+      "fills_count": 552,
+      "scanned_at": "2026-11-30T05:49:28.653285+00:00"
     },
     {
-      "wallet": "0xc86781f99078e71c2cbf9cd8b9712d52b28b6e65",
-      "score": 0.3555,
+      "wallet": "0x53d46373a2431cb7d79da4dfa4a2739cc53dd6d8",
+      "score": 0.3536,
       "dimensions": {
         "asset_preferences": 0.0,
-        "timing_profile": 0.3244,
+        "timing_profile": 0.3193,
         "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 1256,
-      "scanned_at": "2026-11-29T23:40:22.090881+00:00"
-    },
-    {
-      "wallet": "0xebbfdaeca588daacd9ea2d79e289dcd9774f5d5b",
-      "score": 0.3542,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.3607,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 0.9338,
+        "entry_exit_style": 0.9999,
         "hold_duration": 0.0
       },
       "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:47:30.922496+00:00"
-    },
-    {
-      "wallet": "0x8923cdff38a43d1fd59d323c35b900047e431bac",
-      "score": 0.3505,
-      "dimensions": {
-        "asset_preferences": 0.0,
-        "timing_profile": 0.3113,
-        "leverage_profile": 0.0,
-        "entry_exit_style": 1.0,
-        "hold_duration": 0.0
-      },
-      "fills_count": 2000,
-      "scanned_at": "2026-11-29T23:44:36.567915+00:00"
+      "scanned_at": "2026-11-30T05:46:08.071016+00:00"
     }
   ]
 }
